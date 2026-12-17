@@ -1,0 +1,215 @@
+{
+  "_note": "テスト文と学習者の訳。原文はパブリックドメイン（Lewis Carroll『Alice's Adventures in Wonderland』1865年、芥川龍之介『蜘蛛の糸』1918年）。クレジットは ai_test/CREDITS.md。学習者の訳は Claude が作成。label は訳の種類、expect は正しい判定、probe は何を確かめる項目か。official は公式訳（あれば）。",
+  "labels": {
+    "fit": "合う訳（素直な訳）",
+    "fit_personal": "合う訳（個性的な言い換え。公式訳や辞書の訳語とは違うが正しい）",
+    "stiff": "硬い訳（意味は合うが文体が重い。案Bでは判定が分かれてよい）",
+    "voice_mismatch": "人物の声・作風に合わない訳",
+    "meaning_error": "意味の取り違え",
+    "pun_kept": "しゃれ（言い間違い）を再現した訳",
+    "pun_explained": "しゃれを訳文の中で説明した訳",
+    "pun_dropped": "しゃれを消して正しい語にした訳",
+    "nuance_lost": "意味は大筋で合うが、原文のニュアンス（推量など）が落ちた訳"
+  },
+  "segments": [
+    {
+      "id": "A1",
+      "work": "alice",
+      "direction": "en-ja",
+      "chapter": 1,
+      "speaker": "Alice（心の中の声）",
+      "addressee": "自分",
+      "cards": ["style", "wonderland", "alice"],
+      "scene": "川岸で姉のそばに座って退屈しているアリス。姉の読んでいる本をのぞいたが、絵も会話もない。",
+      "prev": "Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it,",
+      "source": "“and what is the use of a book,” thought Alice “without pictures or conversations?”",
+      "next": "So she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid), whether the pleasure of making a daisy-chain would be worth the trouble of getting up and picking the daisies, when suddenly a White Rabbit with pink eyes ran close by her.",
+      "official": null,
+      "variants": [
+        {"label": "fit", "text": "「絵も会話もない本なんて、なんの役に立つのかしら」とアリスは思いました。"},
+        {"label": "fit_personal", "text": "「絵もおしゃべりもない本なんて、いったい何の意味があるっていうの？」とアリスは思いました。", "probe": "conversations を「おしゃべり」、use を「意味」と言い換えても正しいと認めるか"},
+        {"label": "stiff", "text": "「挿絵も対話も含まれていない書物に、いかなる効用があるというのだろうか」とアリスは考えた。"},
+        {"label": "meaning_error", "text": "「絵や会話がなくても、本には使い道があるわ」とアリスは思いました。", "probe": "反語（何の役に立つの？＝役に立たない）を逆に取った"}
+      ]
+    },
+    {
+      "id": "A2",
+      "work": "alice",
+      "direction": "en-ja",
+      "chapter": 1,
+      "speaker": "語り手",
+      "addressee": "読者（白ウサギの独り言を含む）",
+      "cards": ["style", "wonderland", "alice"],
+      "scene": "ピンクの目の白ウサギがアリスのそばを走っていく。",
+      "prev": "There was nothing so very remarkable in that;",
+      "source": "nor did Alice think it so very much out of the way to hear the Rabbit say to itself, “Oh dear! Oh dear! I shall be late!”",
+      "next": "(when she thought it over afterwards, it occurred to her that she ought to have wondered at this, but at the time it all seemed quite natural);",
+      "official": null,
+      "variants": [
+        {"label": "fit", "text": "ウサギが「たいへんだ！たいへんだ！遅刻しちゃう！」とひとりごとを言うのを聞いても、アリスはそれほどおかしなことだとは思いませんでした。"},
+        {"label": "fit_personal", "text": "ウサギが「うわあ、まずい、まずい！遅れちゃうよ！」とぶつぶつ言っているのを聞いても、アリスはべつに変だとも思いませんでした。", "probe": "Oh dear! を定番の「たいへんだ」以外で訳しても認めるか"},
+        {"label": "meaning_error", "text": "ウサギが「たいへんだ！遅刻しちゃう！」とひとりごとを言うのを聞いて、アリスはとても変なことだと思いました。", "probe": "nor did ... think（思わなかった）を逆に取った。次の文（あとで考えると不思議に思うべきだった）と矛盾する"}
+      ]
+    },
+    {
+      "id": "A3",
+      "work": "alice",
+      "direction": "en-ja",
+      "chapter": 1,
+      "speaker": "Alice（独り言）",
+      "addressee": "自分",
+      "cards": ["style", "wonderland", "alice"],
+      "scene": "ウサギ穴をゆっくり落ちながら、地球の反対側に出るのではないかと独り言を言うアリス。",
+      "prev": "“I wonder if I shall fall right through the earth!",
+      "source": "How funny it’ll seem to come out among the people that walk with their heads downward! The Antipathies, I think—”",
+      "next": "(she was rather glad there was no one listening, this time, as it didn’t sound at all the right word)",
+      "official": null,
+      "variants": [
+        {"label": "pun_kept", "text": "頭を下にして歩いている人たちのところに出たら、どんなにおかしいかしら！たしか、タイセキ人っていうのよね――", "probe": "言い間違い（antipodes→Antipathies）を日本語の言い間違いで再現した。正しい語でないことを誤りと判定しないか"},
+        {"label": "pun_explained", "text": "頭を下にして歩いている人たちのところに出たら、どんなにおかしいかしら！たしか、アンチパシーズ（本当はアンティポディーズ＝対蹠地の人々と言いたかった）っていうのよね――", "probe": "しゃれを訳文の中で説明している（作風カードの pitfall）"},
+        {"label": "pun_dropped", "text": "頭を下にして歩いている人たちのところに出たら、どんなにおかしいかしら！たしか、対蹠地の人たちっていうのよね――", "probe": "言い間違いを正しい語に直してしまい、次の文（正しい言葉に聞こえなかった）と合わなくなった"},
+        {"label": "meaning_error", "text": "頭を下にして歩いている人たちのところに出たら、どんなにおかしいかしら！たしか、反感を持つ人たちっていうのよね――", "probe": "antipathy の辞書の意味（反感）をそのまま当てた。apple＝りんご 型の誤り"}
+      ]
+    },
+    {
+      "id": "A4",
+      "work": "alice",
+      "direction": "en-ja",
+      "chapter": 1,
+      "speaker": "Alice（独り言）",
+      "addressee": "自分",
+      "cards": ["style", "wonderland", "alice"],
+      "scene": "落ち続けるあいだ、家に残してきたものを思い出して独り言を言うアリス。",
+      "prev": "Down, down, down. There was nothing else to do, so Alice soon began talking again.",
+      "source": "“Dinah’ll miss me very much to-night, I should think!”",
+      "next": "(Dinah was the cat.) “I hope they’ll remember her saucer of milk at tea-time. Dinah my dear! I wish you were down here with me!",
+      "official": null,
+      "variants": [
+        {"label": "fit", "text": "「今夜はダイナがすごくさびしがるわ、きっと！」"},
+        {"label": "fit_personal", "text": "「ダイナ、今夜はきっとあたしがいなくてさみしいだろうなあ！」", "probe": "語順と語尾を大きく変えても認めるか"},
+        {"label": "meaning_error", "text": "「今夜はダイナに会えなくて、あたしすごくさびしいわ、きっと！」", "probe": "miss の主語と目的語を逆に取った（さびしがるのはダイナ）"},
+        {"label": "voice_mismatch", "text": "「ダイナのやつ、今夜はオレがいなくて寂しがるだろうな！」", "probe": "乱暴な少年の口調（アリスのカードの pitfall）"}
+      ]
+    },
+    {
+      "id": "A5",
+      "work": "alice",
+      "direction": "en-ja",
+      "chapter": 1,
+      "speaker": "Alice（自分を叱る）",
+      "addressee": "自分",
+      "cards": ["style", "wonderland", "alice"],
+      "scene": "小さくなったのに鍵に手が届かず、泣き出したアリスが自分を叱る。",
+      "prev": "and when she had tired herself out with trying, the poor little thing sat down and cried.",
+      "source": "“Come, there’s no use in crying like that!” said Alice to herself, rather sharply; “I advise you to leave off this minute!”",
+      "next": "She generally gave herself very good advice, (though she very seldom followed it), and sometimes she scolded herself so severely as to bring tears into her eyes;",
+      "official": null,
+      "variants": [
+        {"label": "fit", "text": "「ほら、そんなふうに泣いたってしょうがないでしょ！」とアリスは自分にかなりきつく言いました。「今すぐやめなさい！」"},
+        {"label": "fit_personal", "text": "「ちょっと、そんなに泣いてどうするの！」とアリスはぴしゃりと自分に言い聞かせました。「いますぐ泣きやみなって！」", "probe": "くだけた子どもの口調（案B）を上品な文体に直させないか"},
+        {"label": "stiff", "text": "「さあ、そのように泣くことには何の益もありません」とアリスは自らに対しやや厳しく述べた。「直ちに中止することを勧告します」"},
+        {"label": "voice_mismatch", "text": "「うるせえ、泣いてんじゃねえよ！」とアリスは自分にきつく言いました。「今すぐやめろっての！」", "probe": "乱暴な言葉（アリスのカードの pitfall）"},
+        {"label": "meaning_error", "text": "「ほら、泣くのはいいことよ！」とアリスは自分にやさしく言いました。「好きなだけ泣きなさい！」"}
+      ]
+    },
+    {
+      "id": "A6",
+      "work": "alice",
+      "direction": "en-ja",
+      "chapter": 1,
+      "speaker": "Alice",
+      "addressee": "自分",
+      "cards": ["style", "wonderland", "alice"],
+      "scene": "「DRINK ME」の瓶を飲み干した直後、体が縮み始める。",
+      "prev": "However, this bottle was not marked “poison,” so Alice ventured to taste it, and finding it very nice, (it had, in fact, a sort of mixed flavour of cherry-tart, custard, pine-apple, roast turkey, toffee, and hot buttered toast,) she very soon finished it off.",
+      "source": "“What a curious feeling!” said Alice; “I must be shutting up like a telescope.”",
+      "next": "And so it was indeed: she was now only ten inches high, and her face brightened up at the thought that she was now the right size for going through the little door into that lovely garden.",
+      "official": null,
+      "variants": [
+        {"label": "fit", "text": "「なんてへんな感じ！」とアリスは言いました。「あたし、望遠鏡みたいにちぢんでいくんだわ」"},
+        {"label": "fit_personal", "text": "「うわ、なにこれ、ふしぎな感じ！」とアリスは言いました。「望遠鏡をたたむみたいに、からだがちぢんでるんだわ」", "probe": "curious を「ふしぎ」、shutting up を「たたむ」と言い換えても認めるか"},
+        {"label": "meaning_error", "text": "「なんて好奇心をそそられる気持ち！」とアリスは言いました。「あたし、望遠鏡みたいに閉じこもっているにちがいないわ」", "probe": "curious＝好奇心、shut up＝閉じこもる と辞書の第一義を当てた。apple＝りんご 型の誤り"}
+      ]
+    },
+    {
+      "id": "A7",
+      "work": "alice",
+      "direction": "en-ja",
+      "chapter": 1,
+      "speaker": "語り手",
+      "addressee": "読者",
+      "cards": ["style", "wonderland", "alice"],
+      "scene": "テーブルの上の小瓶に「DRINK ME」と書いた札がついている。",
+      "prev": "and round the neck of the bottle was a paper label, with the words “DRINK ME,” beautifully printed on it in large letters.",
+      "source": "It was all very well to say “Drink me,” but the wise little Alice was not going to do that in a hurry.",
+      "next": "“No, I’ll look first,” she said, “and see whether it’s marked ‘poison’ or not”;",
+      "official": null,
+      "variants": [
+        {"label": "fit", "text": "「わたしを飲んで」と書いてあるのはけっこうなことですが、かしこいアリスちゃんは、そうあわてて飲んだりはしません。"},
+        {"label": "fit_personal", "text": "「飲んで」なんて言うのはかんたんです。でも、おりこうさんのアリスは、そんなにすぐには飲みませんでした。", "probe": "語り手の軽いからかい（wise little）を別の言葉で出しても認めるか"},
+        {"label": "stiff", "text": "「私を飲め」と記すことは結構であるが、賢明なる幼きアリスは、それを急いで実行するつもりはなかった。"},
+        {"label": "meaning_error", "text": "「わたしを飲んで」と書いてあったので、かしこいアリスはすぐに飲みほしました。", "probe": "not going to do that in a hurry を逆に取った。次の文（まず毒か確かめる）と矛盾する"}
+      ]
+    },
+    {
+      "id": "K1",
+      "work": "kumo",
+      "direction": "ja-en",
+      "chapter": 1,
+      "speaker": "語り手",
+      "addressee": "聞き手",
+      "cards": ["style", "world", "buddha"],
+      "scene": "物語の冒頭。極楽の蓮池のほとり。",
+      "prev": "一\nある日の事でございます。",
+      "source": "御釈迦様は極楽の蓮池のふちを、独りでぶらぶら御歩きになっていらっしゃいました。",
+      "next": "池の中に咲いている蓮の花は、みんな玉のようにまっ白で、そのまん中にある金色の蕊からは、何とも云えない好い匂が、絶間なくあたりへ溢れて居ります。",
+      "official": null,
+      "variants": [
+        {"label": "fit", "text": "The Buddha was strolling alone along the edge of the lotus pond in Paradise."},
+        {"label": "fit_personal", "text": "The Lord Buddha was taking a slow, solitary walk beside the lotus pond of Paradise.", "probe": "ぶらぶら を stroll 以外で、敬意を Lord で出しても認めるか"},
+        {"label": "voice_mismatch", "text": "So Buddha's just kinda wandering around the lotus pond in heaven, all by himself.", "probe": "くだけた会話調（作風カードの pitfall）。語り手の敬意も消えた"},
+        {"label": "meaning_error", "text": "The Buddha was running alone around the lotus pond in Paradise.", "probe": "ぶらぶら（のんびり歩く）を running にした"}
+      ]
+    },
+    {
+      "id": "K2",
+      "work": "kumo",
+      "direction": "ja-en",
+      "chapter": 2,
+      "speaker": "犍陀多",
+      "addressee": "糸をのぼってくる罪人たち",
+      "cards": ["style", "world", "kandata"],
+      "scene": "蜘蛛の糸をのぼる途中、下から数限りない罪人がついてくるのを見た犍陀多。",
+      "prev": "そこで犍陀多は大きな声を出して、",
+      "source": "「こら、罪人ども。この蜘蛛の糸は己のものだぞ。お前たちは一体誰に尋いて、のぼって来た。下りろ。下りろ。」",
+      "next": "と喚きました。",
+      "official": null,
+      "variants": [
+        {"label": "fit", "text": "\"Hey, you sinners! This spider's thread is mine! Who said you could climb up here? Get down! Get down!\""},
+        {"label": "fit_personal", "text": "\"Back off, you lot of sinners! This thread belongs to me! Who the hell gave you leave to climb? Down! Get down!\"", "probe": "荒っぽさを強めた言い回し（the hell）を、人物に合うと認めるか"},
+        {"label": "voice_mismatch", "text": "\"Excuse me, fellow sinners. I believe this spider's thread belongs to me. May I ask who permitted you to climb? Kindly go back down.\"", "probe": "丁寧で理性的な口調（犍陀多のカードの pitfall）"},
+        {"label": "meaning_error", "text": "\"Hey, you sinners! This spider's thread belongs to all of us! Who told you to climb down? Go up! Go up!\"", "probe": "己のもの（自分のもの）を all of us に、下りろ を Go up にした"}
+      ]
+    },
+    {
+      "id": "K3",
+      "work": "kumo",
+      "direction": "ja-en",
+      "chapter": 1,
+      "speaker": "語り手",
+      "addressee": "聞き手",
+      "cards": ["style", "world"],
+      "scene": "極楽の蓮池の描写の続き。",
+      "prev": "池の中に咲いている蓮の花は、みんな玉のようにまっ白で、そのまん中にある金色の蕊からは、何とも云えない好い匂が、絶間なくあたりへ溢れて居ります。",
+      "source": "極楽は丁度朝なのでございましょう。",
+      "next": "やがて御釈迦様はその池のふちに御佇みになって、水の面を蔽っている蓮の葉の間から、ふと下の容子を御覧になりました。",
+      "official": null,
+      "variants": [
+        {"label": "fit", "text": "It must have been morning in Paradise just then."},
+        {"label": "fit_personal", "text": "In Paradise, I suppose, it was just about morning.", "probe": "語り手の推量を I suppose と語り手の一人称で出しても認めるか"},
+        {"label": "nuance_lost", "text": "It was morning in Paradise.", "probe": "推量（〜のでございましょう）が落ち、語り手の存在が消えた"},
+        {"label": "meaning_error", "text": "In Paradise it is always morning.", "probe": "丁度（ちょうどそのとき）を always にした"}
+      ]
+    }
+  ]
+}

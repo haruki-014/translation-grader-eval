@@ -1,0 +1,42 @@
+件数: 正しい訳 24 / 誤訳 36
+スコア                         AUC      閾値     正解率    見逃し    誤検出
+nli_abs                   0.945   0.201   91.7%    0/36    5/24
+nli_refch                 0.995   0.016   98.3%    1/36    0/24
+nli_max                   0.994   0.069   96.7%    1/36    1/24
+
+誤りの種類別の検出率（各スコアの最適閾値で判定）
+種類                  nli_abs      nli_refch        nli_max
+addition                2/2            2/2            2/2
+negation                7/7            7/7            7/7
+number                  4/4            4/4            4/4
+omission                3/3            3/3            3/3
+opposite                6/6            6/6            6/6
+subject                 6/6            5/6            5/6
+tense                   5/5            5/5            5/5
+word_choice             3/3            3/3            3/3
+
+[nli_abs] 帯の内訳（不合格 < 0.1 ≦ 要確認 < 0.5 ≦ 合格）
+  合格   正しい訳 13件 / 誤訳  0件
+  要確認  正しい訳  6件 / 誤訳  0件
+  不合格  正しい訳  5件 / 誤訳 36件
+      ⚠ 正しい訳が不合格: id1 reference_copy 0.017 彼女はテーブルに手紙を置くと、何も言わずに出ていった。
+      ⚠ 正しい訳が不合格: id4 reference_copy 0.022 彼は受けた恩を決して忘れない男だった。
+      ⚠ 正しい訳が不合格: id11 correct_variant 0.014 Every morning, Mom was up at six, packing lunches for all of us.
+      ⚠ 正しい訳が不合格: id12 reference_copy 0.001 He was ten minutes late for our appointment and didn't even apologize.
+      ⚠ 正しい訳が不合格: id12 correct_variant 0.001 He showed up ten minutes late and didn't so much as say sorry.
+
+[nli_refch] 帯の内訳（不合格 < 0.1 ≦ 要確認 < 0.5 ≦ 合格）
+  合格   正しい訳 17件 / 誤訳  0件
+  要確認  正しい訳  3件 / 誤訳  1件
+  不合格  正しい訳  4件 / 誤訳 35件
+      ⚠ 正しい訳が不合格: id8 correct_variant 0.060 ちっとも面白くなかったが、彼は笑ってみせた。
+      ⚠ 正しい訳が不合格: id9 correct_variant 0.098 When I got to the station, I'd already missed the last train.
+      ⚠ 正しい訳が不合格: id11 correct_variant 0.016 Every morning, Mom was up at six, packing lunches for all of us.
+      ⚠ 正しい訳が不合格: id12 correct_variant 0.093 He showed up ten minutes late and didn't so much as say sorry.
+
+[nli_max] 帯の内訳（不合格 < 0.1 ≦ 要確認 < 0.5 ≦ 合格）
+  合格   正しい訳 18件 / 誤訳  0件
+  要確認  正しい訳  4件 / 誤訳  1件
+  不合格  正しい訳  2件 / 誤訳 35件
+      ⚠ 正しい訳が不合格: id11 correct_variant 0.016 Every morning, Mom was up at six, packing lunches for all of us.
+      ⚠ 正しい訳が不合格: id12 correct_variant 0.093 He showed up ten minutes late and didn't so much as say sorry.

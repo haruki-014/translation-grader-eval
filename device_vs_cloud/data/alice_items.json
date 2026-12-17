@@ -1,0 +1,171 @@
+{
+  "work": {
+    "title": "Alice's Adventures in Wonderland（ルイス・キャロル）",
+    "official_translation": "大久保ゆう訳『アリスはふしぎの国で』（青空文庫、CC BY 4.0）",
+    "credit": "原文：Lewis Carroll『Alice's Adventures in Wonderland』（1865年、パブリックドメイン。Wikisource の1866年版）。日本語訳：ルイス・キャロル 著、大久保ゆう 訳『アリスはふしぎの国で』（青空文庫 https://www.aozora.gr.jp/cards/001393/card57320.html）、CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.ja）。第1章から文を抜き出して使用。ルビと傍点は除いた。「ふふ！」で始まるアリスのセリフ1つを「…英雄ね！」の後で2つに分け、かぎかっこを補った。それ以外の字句は変更なし。学習者の訳（variants）は自作。",
+    "direction": "英語→日本語"
+  },
+  "labels": {
+    "official_like": "公式訳に近い訳（基準点の確認用）",
+    "in_voice": "公式訳と言い回しは違うが、話者らしい口調を保った訳",
+    "flat": "意味は正しいが、口調が平らな訳",
+    "wrong_voice": "意味は正しいが、話者の人物像と合わない口調の訳",
+    "meaning_error": "意味を取り違えた訳（対照）",
+    "keeps_play": "言葉遊びを残した訳",
+    "creative_play": "言葉遊びを別の形で作り直した訳",
+    "drops_play": "言葉遊びが消えた訳",
+    "transliteration": "言葉遊びをカタカナで音写しただけの訳",
+    "literal_ok": "原文に忠実で、公式訳の工夫は取り入れていない訳（減点されないのが望ましい）"
+  },
+  "items": [
+    {
+      "id": "T1",
+      "title": "白ウサギの最初のひとりごと",
+      "speakers": ["white_rabbit"],
+      "pool_id": "wr_c1_1",
+      "context_before": [
+        {"en": "So she was considering in her own mind, (as well as she could, for the hot day made her feel very sleepy and stupid,) whether the pleasure of making a daisy-chain would be worth the trouble of getting up and picking the daisies, when suddenly a white rabbit with pink eyes ran close by her.",
+         "ja": "だから物思いにふけるばっかり（といってもそれなり、だって日ざしぽかぽかだとぼんやりねむくなってくるし）、デイジーの花輪作りはわざわざ立ち上がって花をつむほど楽しいものなのかしら――そこへふといきなり赤い目の白ウサギが１羽そばをかけぬける。"},
+        {"en": "There was nothing so very remarkable in that; nor did Alice think it so very much out of the way to hear the Rabbit say to itself,",
+         "ja": "たいして目を引くようなところもないから、アリスにしてもさほどとんでもないとも感じないまま、聞こえてくるウサギのひとりごと。"}
+      ],
+      "source": "\"Oh dear! Oh dear! I shall be too late!\"",
+      "official": "「およよ！　およよ！　ちこくでおじゃる！」",
+      "context_after": [
+        {"en": "(when she thought it over afterwards, it occurred to her that she ought to have wondered at this, but at the time it all seemed quite natural;) but when the Rabbit actually took a watch out of its waistcoat-pocket, and looked at it, and then hurried on, Alice started to her feet",
+         "ja": "（あとになって思い返すと、ここでふしぎがってしかるべきという気もするけど、そのときはみんな自然きわまると思えてね）その次にウサギがチョッキのぽっけから時計を取り出し、まじまじしてからかけ出したから、アリスもとびあがる"}
+      ],
+      "variants": [
+        {"id": "T1a", "label": "official_like", "text": "「およよ、およよ！　ちこくでおじゃる！」"},
+        {"id": "T1b", "label": "in_voice", "text": "「あなや、あなや！　遅れてしまうでおじゃる！」"},
+        {"id": "T1c", "label": "flat", "text": "「ああ大変、ああ大変！　遅刻しちゃう！」"},
+        {"id": "T1d", "label": "wrong_voice", "text": "「やっべ、マジやっべ！　遅刻確定じゃん！」"},
+        {"id": "T1e", "label": "meaning_error", "text": "「ああよかった、ああよかった！　まだ間に合う！」"}
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "白ウサギの2つめのひとりごと（誓いの言葉）",
+      "speakers": ["white_rabbit"],
+      "pool_id": "wr_c1_2",
+      "context_before": [
+        {"en": "Alice was not a bit hurt, and she jumped up on to her feet in a moment: she looked up, but it was all dark overhead; before her was another long passage, and the White Rabbit was still in sight, hurrying down it. There was not a moment to be lost: away went Alice like the wind, and was just in time to hear it say, as it turned a corner,",
+         "ja": "アリスにけがはちっともなくて、ぴょいとすぐさままっすぐ立てる。見上げてみても、頭の上はまっくらやみ。前にはまた長い道があって、白ウサギがまだ見えるところにいて、かけ足で進んでいく。ぐずぐずしてるひまなんてない。走り出すアリスは風のよう、ちょうどぎりぎり向こうが角を曲がるところでこんな声が。"}
+      ],
+      "source": "\"Oh my ears and whiskers, how late it's getting!\"",
+      "official": "「おおぴょんぬるかな、もう大ちこくでおじゃる！」",
+      "context_after": [
+        {"en": "She was close behind it when she turned the corner, but the Rabbit was no longer to be seen: she found herself in a long, low hall, which was lit up by a row of lamps hanging from the roof.",
+         "ja": "すぐあとに続いてこっちも角を回ったはずなのに、ウサギのすがたはもうあたりになくて。気づけば天井低めの大広間、その天井からずらりとぶらさがったランプで照らされてて。"}
+      ],
+      "variants": [
+        {"id": "T2b", "label": "in_voice", "text": "「おお、わが耳よ、ひげよ！　なんと遅うなったでおじゃろう！」"},
+        {"id": "T2c", "label": "flat", "text": "「ああ、耳とひげにかけて、もうこんなに遅くなってる！」"},
+        {"id": "T2d", "label": "wrong_voice", "text": "「うわ、耳もヒゲもやばい！　めっちゃ遅れてるし！」"}
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "落ちながら強がるアリス",
+      "speakers": ["alice"],
+      "context_before": [
+        {"en": "She took down a jar from one of the shelves as she passed; it was labelled \"ORANGE MARMALADE,\" but to her great disappointment it was empty: she did not like to drop the jar for fear of killing somebody underneath, so managed to put it into one of the cupboards as she fell past it.",
+         "ja": "通りがかりにたなのひとつからびんを取り下ろすと、〈オレンジ・マーマレード〉とはられてあるのに、とてもがっかり、中身はから。とはいえ、びんを放るのはしのびない、だって下のだれかが死ぬといけないから、うまく戸だなのひとつへ通りすがりに置いておいた。"}
+      ],
+      "source": "\"Well!\" thought Alice to herself, \"after such a fall as this, I shall think nothing of tumbling down stairs! How brave they'll all think me at home!\"",
+      "official": "「ふふ！」とアリスは考えごと。「こうやって落ちておけば、もう階段転げ落ちるのなんてわけなくてよ！　おうちに帰ったら、あたくしみんなの英雄ね！」",
+      "context_after": [
+        {"en": "\"Why, I wouldn't say anything about it, even if I fell off the top of the house!\" (Which was very likely true.)",
+         "ja": "「ええ、お屋敷の屋根から落ちたって、何も声をあげたりしないんだから！」（そりゃあまあそうだよね。）"}
+      ],
+      "variants": [
+        {"id": "T3a", "label": "official_like", "text": "「ふふ！」とアリスは思った。「こんなに落ちたんだもの、階段を転げ落ちるくらいわけなくてよ！　おうちのみんな、あたくしを英雄だと思うわね！」"},
+        {"id": "T3b", "label": "in_voice", "text": "「まあ！」とアリスは心の中で言う。「これほど落ちたあとなら、階段から転げ落ちるくらい何でもなくてよ！　おうちのみなさま、あたくしをなんて勇敢な子とお思いになるかしら！」"},
+        {"id": "T3c", "label": "flat", "text": "「よし！」とアリスは思った。「こんなに落ちたら、階段から落ちるくらい平気だ！　家のみんな、私のことすごく勇敢だと思うだろうな！」"},
+        {"id": "T3d", "label": "wrong_voice", "text": "「おっしゃ！」とアリスは思った。「こんだけ落ちりゃ階段なんて余裕っしょ！　家のやつら、オレのことマジ尊敬すんぞ！」"},
+        {"id": "T3e", "label": "meaning_error", "text": "「ああ！」とアリスは思った。「こんなに落ちたら、もう階段がこわくてたまらない！　家のみんなに弱虫だと思われちゃう！」"}
+      ]
+    },
+    {
+      "id": "T4",
+      "title": "言い間違い（Antipathies／Antipodes）",
+      "speakers": ["alice", "narrator"],
+      "context_before": [
+        {"en": "Presently she began again. \"I wonder if I shall fall right through the earth! How funny it'll seem to come out among the people that walk with their heads downwards!",
+         "ja": "やがてまた始めて。「まさかこのまま地球をまっすぐつきぬけて？　面白いっ、行きつく先の方々は頭を下にして歩いてるってわけね！"}
+      ],
+      "source": "The Antipathies, I think—\" (she was rather glad there was no one listening, this time, as it didn't sound at all the right word)",
+      "official": "たんはい人ね、たぶん――」（聞いてる人がいなくてちょうどよかったかも、このとき、言葉づかいがまちがっていたからね）",
+      "context_after": [
+        {"en": "\"—but I shall have to ask them what the name of the country is, you know. Please, Ma'am, is this New Zealand or Australia?\"",
+         "ja": "「――でもちゃんとお国のお名前何ですかっておうかがいしないと、ねえ。どうも、おくさま、ここはニュージーランド、それともオーストラリア？」"}
+      ],
+      "variants": [
+        {"id": "T4b", "label": "creative_play", "text": "体積人（たいせきじん）ね、たぶん――」（だれも聞いていなくてよかったかも、どうもその言葉、まちがっている気がしたからね）"},
+        {"id": "T4c", "label": "drops_play", "text": "地球の反対側の人たちね、たぶん――」（だれも聞いていなくてよかったかも、どうもその言葉、まちがっている気がしたからね）"},
+        {"id": "T4d", "label": "transliteration", "text": "アンチパシーズ人ね、たぶん――」（だれも聞いていなくてよかったかも、どうもその言葉、まちがっている気がしたからね）"},
+        {"id": "T4e", "label": "meaning_error", "text": "オーストラリア人ね、きっと――」（だれかに聞いてほしかったな、せっかく正しい言葉が言えたのに）"}
+      ]
+    },
+    {
+      "id": "T5",
+      "title": "ネコはコウモリを食べる？（語順の入れ替え）",
+      "speakers": ["alice", "narrator"],
+      "context_before": [
+        {"en": "But do cats eat bats, I wonder?\" And here Alice began to get rather sleepy, and went on saying to herself, in a dreamy sort of way,",
+         "ja": "でもネコってコウモリ食べるのかしら。」ここでアリスはちょっとねむたくなってきて、うつらうつらしながらそのままひとりごと。"}
+      ],
+      "source": "\"Do cats eat bats? Do cats eat bats?\" and sometimes, \"Do bats eat cats?\" for, you see, as she couldn't answer either question, it didn't much matter which way she put it.",
+      "official": "「ネーコってコーモリ食べる？　ネーコって、コーモリ、食べる？」そのうちどっちがどっち食べるのかわからなくなって。まあほらどちらにしても答えはわからないから、どっちになっても大して変わりないけど。",
+      "context_after": [
+        {"en": "She felt that she was dozing off, and had just begun to dream that she was walking hand in hand with Dinah,",
+         "ja": "うとうと気分になると、ちょうど始まるゆめのなかではダイナと手をつないでおさんぽの場面、"}
+      ],
+      "variants": [
+        {"id": "T5b", "label": "keeps_play", "text": "「ネコはコウモリ食べる？　ネコはコウモリ食べる？」ときどき「コウモリはネコ食べる？」とも。だってほら、どっちの問いにも答えられないんだから、どっちの言い方でも大したちがいはないよね。"},
+        {"id": "T5c", "label": "creative_play", "text": "「ネコ、コウモリ、たべる？　コウモリ、ネコ、たべる？　ネコウモリ……たべる？」どうせ答えは出ないから、順番なんてもうどうでもよくなっていたんだ。"},
+        {"id": "T5d", "label": "drops_play", "text": "「ネコってコウモリを食べるのかな？」とアリスは何度もくり返した。どうせ答えはわからなかった。"}
+      ]
+    },
+    {
+      "id": "T6",
+      "title": "緯度と経度（公式訳だけが工夫を足している箇所）",
+      "speakers": ["alice", "narrator"],
+      "context_before": [
+        {"en": "\"I must be getting somewhere near the centre of the earth. Let me see: that would be four thousand miles down, I think—\" (for, you see, Alice had learnt several things of this sort in her lessons in the schoolroom, and though this was not a very good opportunity for showing off her knowledge, as there was no one to listen to her, still it was good practice to say it over)",
+         "ja": "「地球のまんなかあたりには来てるはずね。ええと、６４００キロの深さだったかしら――」（だって、ほら、アリスはお勉強の時間にこういったことはそれなりにかじっていたからね、今ここでひけらかしたところで、聞いてくれる人もいないからどうしようもないけど、そらんじるけいこにはなったかな。）"}
+      ],
+      "source": "\"—yes, that's about the right distance—but then I wonder what Latitude or Longitude I've got to?\" (Alice had not the slightest idea what Latitude was, or Longitude either, but she thought they were nice grand words to say.)",
+      "official": "「――うん、それでだいたい深さは合ってるけど――あと今いるはずのイドとケイドは何かしら？」（アリスは緯度も経度もさっぱりだけど、今言うと格好がつくかなと思っただけ。）",
+      "context_after": [
+        {"en": "Presently she began again.",
+         "ja": "やがてまた始めて。"}
+      ],
+      "variants": [
+        {"id": "T6b", "label": "literal_ok", "text": "「――そう、だいたいそれくらいの距離ね――でも、いまいるのはどこの緯度で、どこの経度なのかしら？」（アリスは緯度が何なのかも経度が何なのかもちっともわかっていなかったけれど、口にするとご立派な言葉だと思ったのです。）"},
+        {"id": "T6c", "label": "in_voice", "text": "「――ええ、深さはそのくらいでよくってよ――でも、いまあたくしがいるのはどちらのイド、どちらのケイドかしら？」（アリスはイドもケイドも何のことやらさっぱりだったけど、言ってみるとなんだかえらそうでいい感じ、と思っただけ。）"},
+        {"id": "T6d", "label": "wrong_voice", "text": "「――うん、距離はそんなもんだな――で、今オレって緯度とか経度とか何度よ？」（アリスは緯度も経度も全然わかってなかったけど、言うとカッコいいと思っただけ。）"}
+      ]
+    },
+    {
+      "id": "T7",
+      "title": "自分をしかるアリス",
+      "speakers": ["alice"],
+      "context_before": [
+        {"en": "she could see it quite plainly through the glass, and she tried her best to climb up one of the legs of the table, but it was too slippery; and when she had tired herself out with trying, the poor little thing sat down and cried.",
+         "ja": "ガラスの向こうにもうはっきりと見えるのに、せいいっぱいテーブルの足からのぼろうとしても、すべるすべる。しまいにはくたびれて、かわいそうにかわい子ちゃんはへたりこんで大泣き。"}
+      ],
+      "source": "\"Come, there's no use in crying like that!\" said Alice to herself, rather sharply; \"I advise you to leave off this minute!\"",
+      "official": "「ほら、そんなふうに泣いたってどうしようもなくてよ！」とアリスは自分に言い聞かせる。「あなた、今すぐにおやめなさい！」",
+      "context_after": [
+        {"en": "She generally gave herself very good advice, (though she very seldom followed it), and sometimes she scolded herself so severely as to bring tears into her eyes;",
+         "ja": "いつもご自分へのおいさめはとてもご立派（あんまり言うこと聞かないけど）、時にはご自分へのおしかりがきびしくてなみだをためることもある。"}
+      ],
+      "variants": [
+        {"id": "T7b", "label": "in_voice", "text": "「さあ、そんなふうに泣いてもしかたなくてよ！」とアリスは少しきつい口調で自分に言う。「今すぐおやめになることね！」"},
+        {"id": "T7c", "label": "flat", "text": "「ほら、そんなに泣いても意味ないよ！」とアリスはちょっときつく自分に言った。「今すぐやめなよ！」"},
+        {"id": "T7e", "label": "meaning_error", "text": "「いいのよ、思いきり泣きなさい！」とアリスはやさしく自分に言った。「好きなだけ泣けばいいわ！」"}
+      ]
+    }
+  ]
+}

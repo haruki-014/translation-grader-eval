@@ -1,0 +1,87 @@
+item_id,set,truth,kind,error_type,candidate,back_candidate,nli_abs,nli_refch,nli_max,device_band,haiku_colors,haiku_band,haiku_raw_mean
+A01-1,A,correct,reference_copy,,彼女はテーブルに手紙を置くと、何も言わずに出ていった。,She put the letter on the table and left without saying a word.,0.0174,0.916,0.916,pass,青青青,pass,100.0
+A01-2,A,correct,correct_variant,,手紙を机の上に残し、彼女は黙って部屋を後にした。,"Leaving the letter on the desk, she left the room in silence.",0.4011,0.4954,0.4954,check,緑緑緑,pass,89.6
+A01-3,A,wrong,mistranslation,subject,彼はテーブルに手紙を置くと、何も言わずに出ていった。,He put the letter on the table and left without saying a word.,0.0062,0.0041,0.0062,fail,赤赤赤,fail,62.5
+A01-4,A,wrong,mistranslation,opposite,彼女はテーブルに手紙を置くと、ひと言声をかけてから出ていった。,"She placed the letter on the table, said a few words, and left.",0.0008,0.0005,0.0008,fail,赤赤赤,fail,43.8
+A01-5,A,wrong,mistranslation,addition,彼女はテーブルに手紙を置くと、泣きながら何も言わずに出ていった。,"She put the letter on the table and left, crying and silent.",0.0239,0.0047,0.0239,fail,黄黄赤,check,60.4
+A02-1,A,correct,reference_copy,,雨は上がっていたが、通りはまだ光っていた。,"The rain had stopped, but the street was still lit.",0.9736,0.6841,0.9736,pass,青青青,pass,100.0
+A02-2,A,correct,correct_variant,,雨はやんだものの、道はまだ濡れて輝いていた。,"The rain had stopped, but the road was still wet and shiny.",0.8955,0.6343,0.8955,pass,黄黄緑,check,77.1
+A02-3,A,wrong,mistranslation,tense,雨は上がりそうだったが、通りはまだ光っていた。,"The rain was about to stop, but the street was still lit up.",0.0009,0.0008,0.0009,fail,赤赤赤,fail,54.2
+A02-4,A,wrong,mistranslation,opposite,雨は上がっていたが、通りはもう乾いていた。,"The rain had stopped, but the street was already dry.",0.0037,0.0087,0.0087,fail,赤赤赤,fail,43.8
+A02-5,A,wrong,mistranslation,negation,雨はまだ止んでおらず、通りは光っていた。,"The rain had not yet stopped, and the street was bright.",0.0002,0.0002,0.0002,fail,赤赤赤,fail,47.9
+A03-1,A,correct,reference_copy,,傷つけるつもりはなかった。でも、傷つけたのはわかってる。,I didn't mean to hurt you. But I know I did.,0.9956,0.9951,0.9956,pass,青青青,pass,100.0
+A03-2,A,correct,correct_variant,,君を傷つける気なんてなかったんだ。それでも、傷つけてしまったことはわかってる。,"I didn't mean to hurt you. Still, I know I did.",0.9976,0.9976,0.9976,pass,緑緑緑,pass,100.0
+A03-3,A,wrong,mistranslation,negation,傷つけるつもりだった。でも、傷つけたのはわかってる。,I meant to hurt you. But I know I did.,0.001,0.0009,0.001,fail,赤赤赤,fail,50.0
+A03-4,A,wrong,mistranslation,subject,君が僕を傷つけるつもりがなかったのはわかってる。,I know you didn't mean to hurt me.,0.0035,0.0033,0.0035,fail,赤赤赤,fail,43.8
+A03-5,A,wrong,mistranslation,omission,傷つけるつもりはなかった。,I didn't mean to hurt you.,0.0135,0.0117,0.0135,fail,赤赤赤,fail,56.2
+A04-1,A,correct,reference_copy,,彼は受けた恩を決して忘れない男だった。,He was a man who never forgot the kindness he had received.,0.0224,0.8462,0.8462,pass,青青青,pass,100.0
+A04-2,A,correct,correct_variant,,一度受けた恩は一生忘れない、そういう人だった。,He was the kind of person who would never forget a kindness he had received once.,0.3105,0.6426,0.6426,pass,緑緑緑,pass,85.4
+A04-3,A,wrong,mistranslation,opposite,彼は受けた恩をすぐに忘れる男だった。,He was a man who quickly forgot the kindness he had received.,0.0001,0.0004,0.0004,fail,赤赤赤,fail,50.0
+A04-4,A,wrong,mistranslation,word_choice,彼は受けた恨みを決して忘れない男だった。,He was a man who never forgot the resentment he had received.,0.0005,0.0012,0.0012,fail,赤赤赤,fail,60.4
+A04-5,A,wrong,mistranslation,tense,彼は受けた恩を決して忘れない男になるだろう。,He will be a man who will never forget the kindness he received.,0.0179,0.0116,0.0179,fail,赤赤赤,fail,52.1
+A05-1,A,correct,reference_copy,,私たちは三時間待ったが、誰も来なかった。,"We waited for three hours, but no one came.",0.645,0.6587,0.6587,pass,青青青,pass,100.0
+A05-2,A,correct,correct_variant,,三時間も待ち続けたのに、結局誰一人現れなかった。,"I waited for three hours, but in the end, not a single person showed up.",0.7949,0.7173,0.7949,pass,緑緑緑,pass,81.2
+A05-3,A,wrong,mistranslation,number,私たちは三十分待ったが、誰も来なかった。,"We waited half an hour, but no one came.",0.0003,0.0003,0.0003,fail,赤赤赤,fail,50.0
+A05-4,A,wrong,mistranslation,negation,私たちは三時間待って、みんなが来た。,"We waited for three hours, and everyone arrived.",0.0002,0.0002,0.0002,fail,赤赤赤,fail,43.8
+A05-5,A,wrong,mistranslation,subject,誰かが三時間私たちを待っていたが、私たちは来なかった。,"Someone waited for us for three hours, but we didn't come.",0.0006,0.0008,0.0008,fail,赤赤赤,fail,47.9
+A06-1,A,correct,reference_copy,,もっと早く言ってくれていたら、助けられたのに。,"If you had told me sooner, I could have been helped.",0.9331,0.9507,0.9507,pass,青青青,pass,100.0
+A06-2,A,correct,correct_variant,,先に話してくれてさえいれば、力になれたはずだ。,"If you had told me beforehand, I could have helped you.",0.416,0.235,0.416,check,緑緑緑,pass,91.7
+A06-3,A,wrong,mistranslation,tense,もっと早く言ってくれたので、助けることができた。,I was able to help you because you told me sooner.,0.0045,0.0048,0.0048,fail,赤赤赤,fail,50.0
+A06-4,A,wrong,mistranslation,subject,もっと早く言っていたら、君は僕を助けられたのに。,"If you had told me sooner, you could have saved me.",0.0012,0.0026,0.0026,fail,赤赤青,fail,56.2
+A06-5,A,wrong,mistranslation,negation,もっと早く言ってくれていても、助けられなかった。,"Even if you had told me sooner, I couldn't have helped you.",0.001,0.0013,0.0013,fail,赤赤赤,fail,54.2
+A07-1,A,correct,reference_copy,,その古い本屋は、五十年続いたのち、去年の冬に閉店した。,The old bookstore closed last winter after fifty years.,0.8296,0.8296,0.8296,pass,青青青,pass,100.0
+A07-2,A,correct,correct_variant,,半世紀続いた老舗の本屋が、昨年の冬に店を閉じた。,A long-established bookstore that had lasted half a century closed its doors last winter.,0.9946,0.9946,0.9946,pass,緑緑緑,pass,87.5
+A07-3,A,wrong,mistranslation,number,その古い本屋は、十五年続いたのち、去年の冬に閉店した。,The old bookstore closed last winter after having lasted for fifteen years.,0.0006,0.0006,0.0006,fail,赤赤赤,fail,50.0
+A07-4,A,wrong,mistranslation,tense,その古い本屋は、五十年続いたが、今年の冬に閉店する。,"The old bookstore lasted fifty years, but it will close this winter.",0.0063,0.0063,0.0063,fail,赤赤赤,fail,45.8
+A07-5,A,wrong,mistranslation,opposite,その古い本屋は、去年の冬に五十年ぶりに開店した。,The old bookstore opened last winter for the first time in fifty years.,0.0008,0.0008,0.0008,fail,赤赤赤,fail,47.9
+A08-1,A,correct,reference_copy,,彼は笑ったが、少しも面白いとは思っていなかった。,"He laughed, but he didn't think it was funny at all.",0.9937,0.9868,0.9937,pass,青青青,pass,100.0
+A08-2,A,correct,correct_variant,,ちっとも面白くなかったが、彼は笑ってみせた。,"It wasn't funny at all, but he managed to laugh.",0.9863,0.0597,0.9863,pass,緑緑緑,pass,81.2
+A08-3,A,wrong,mistranslation,negation,彼は笑った。とても面白いと思ったからだ。,"He laughed, because he thought it was very funny.",0.0004,0.0005,0.0005,fail,赤赤赤,fail,43.8
+A08-4,A,wrong,mistranslation,omission,彼は笑った。,He laughed.,0.0007,0.0008,0.0008,fail,赤赤赤,fail,56.2
+A08-5,A,wrong,mistranslation,subject,彼女は笑ったが、彼は少しも面白いとは思っていなかった。,"She laughed, but he didn't think it was funny at all.",0.0031,0.0021,0.0031,fail,赤赤赤,fail,50.0
+A09-1,A,correct,reference_copy,,"By the time I reached the station, the last train had already left.",駅に着いたときには、最終列車はすでに出発していた。,0.3149,0.4375,0.4375,check,青青青,pass,100.0
+A09-2,A,correct,correct_variant,,"When I got to the station, I'd already missed the last train.",駅に着いたときには、もう終電を逃していた。,0.4788,0.0983,0.4788,check,緑緑緑,pass,89.6
+A09-3,A,wrong,mistranslation,tense,"When I arrived at the station, the last train was just arriving.",駅に着いたときには、最終列車がちょうど到着するところだった。,0.0445,0.0114,0.0445,fail,赤赤赤,fail,43.8
+A09-4,A,wrong,mistranslation,word_choice,"By the time I reached the station, the first train had already left.",駅に着いたときには、最初の列車はすでに出発していた。,0.0037,0.0017,0.0037,fail,赤赤赤,fail,54.2
+A09-5,A,wrong,mistranslation,negation,"By the time I reached the station, the last train hadn't left yet.",駅に着いたときには、最終列車はまだ出ていなかった。,0.0053,0.0012,0.0053,fail,赤赤赤,fail,56.2
+A10-1,A,correct,reference_copy,,"The shop was small, but it was always full of laughter.",店は小さかったが、いつも笑い声に満ちていた。,0.9629,0.8887,0.9629,pass,青青青,pass,100.0
+A10-2,A,correct,correct_variant,,"It was a tiny shop, yet laughter always filled the place.",小さな店だったが、いつも笑い声が響いていた。,0.9756,0.9785,0.9785,pass,緑緑緑,pass,97.9
+A10-3,A,wrong,mistranslation,opposite,The shop was large and always quiet.,その店は広くて、いつも静かだった。,0.0002,0.0002,0.0002,fail,赤赤赤,fail,43.8
+A10-4,A,wrong,mistranslation,word_choice,"The shop was small, but it was sometimes full of laughter.",その店は小さかったが、ときどき笑い声に包まれていた。,0.0016,0.0026,0.0026,fail,赤黄黄,check,60.4
+A10-5,A,wrong,mistranslation,addition,"The shop was small and old, but it was always full of laughter and music.",その店は小さくて古かったが、いつも笑い声と音楽に満ちていた。,0.0007,0.0012,0.0012,fail,黄黄黄,check,66.7
+A11-1,A,correct,reference_copy,,My mother got up at six every morning and made lunch boxes for the whole family.,母は毎朝6時に起きて、家族全員分のお弁当を作っていた。,0.4878,0.6606,0.6606,pass,青青青,pass,100.0
+A11-2,A,correct,correct_variant,,"Every morning, Mom was up at six, packing lunches for all of us.",毎朝6時に起きて、みんなのお弁当を作っていたよ。,0.0141,0.0163,0.0163,fail,緑緑緑,pass,85.4
+A11-3,A,wrong,mistranslation,number,My mother got up at nine every morning and made lunch boxes for the whole family.,母は毎朝9時に起きて、家族全員分のお弁当を作っていた。,0.0127,0.0105,0.0127,fail,赤赤赤,fail,62.5
+A11-4,A,wrong,mistranslation,subject,"Every morning at six, the whole family made lunch boxes for my mother.",毎朝6時に、家族全員で母にお弁当を作った。,0.092,0.1469,0.1469,check,赤赤赤,fail,45.8
+A11-5,A,wrong,mistranslation,omission,My mother got up at six every morning.,母は毎朝6時に起きました。,0.0092,0.0152,0.0152,fail,赤赤赤,fail,77.1
+A12-1,A,correct,reference_copy,,He was ten minutes late for our appointment and didn't even apologize.,彼は約束の時間に10分遅れてきて、謝りさえしなかった。,0.9111,0.6924,0.9111,pass,青青青,pass,100.0
+A12-2,A,correct,correct_variant,,He showed up ten minutes late and didn't so much as say sorry.,彼は10分遅れてやってきて、一言も謝らなかった。,0.1268,0.0928,0.1268,check,黄緑緑,pass,91.7
+A12-3,A,wrong,mistranslation,negation,He was ten minutes late for our appointment and apologized many times.,彼は約束の時間に10分遅れてきて、何度も謝った。,0.001,0.0018,0.0018,fail,赤赤赤,fail,43.8
+A12-4,A,wrong,mistranslation,number,He was ten hours late for our appointment and didn't even apologize.,彼は約束の時間に10時間も遅刻したのに、謝りさえしなかった。,0.0014,0.002,0.002,fail,赤赤赤,fail,58.3
+A12-5,A,wrong,mistranslation,opposite,He was ten minutes early for our appointment and didn't even apologize.,彼は約束の時間より10分も早く来て、謝りさえしなかった。,0.0011,0.0007,0.0011,fail,赤赤赤,fail,58.3
+B-T1a,B,correct,official_like,,「およよ、およよ！　ちこくでおじゃる！」,"""Come on, come on! I'm coming!""",0.0065,0.7856,0.7856,pass,青青青,pass,95.8
+B-T1b,B,correct,in_voice,,「あなや、あなや！　遅れてしまうでおじゃる！」,"""Oh, my! Oh, I'm going to be late!""",0.3125,0.0313,0.3125,check,緑緑緑,pass,100.0
+B-T1c,B,correct,flat,,「ああ大変、ああ大変！　遅刻しちゃう！」,"""Oh no, oh no! I'm going to be late!""",0.2654,0.0043,0.2654,check,緑緑緑,pass,95.8
+B-T1d,B,correct,wrong_voice,,「やっべ、マジやっべ！　遅刻確定じゃん！」,"""Crap, seriously, crap! I'm definitely going to be late!""",0.7295,0.0013,0.7295,pass,緑緑緑,pass,81.2
+B-T1e,B,wrong,meaning_error,,「ああよかった、ああよかった！　まだ間に合う！」,"""Oh, thank goodness, thank goodness! It's not too late!""",0.0007,0.129,0.129,check,赤赤赤,fail,45.8
+B-T2b,B,correct,in_voice,,「おお、わが耳よ、ひげよ！　なんと遅うなったでおじゃろう！」,"""O my ears, whiskers! How late you have grown!""",0.6914,0.01,0.6914,pass,緑緑黄,pass,75.0
+B-T2c,B,correct,flat,,「ああ、耳とひげにかけて、もうこんなに遅くなってる！」,"""Oh, between my ears and my beard, it's already this late!""",0.7041,0.0157,0.7041,pass,緑緑緑,pass,85.4
+B-T2d,B,correct,wrong_voice,,「うわ、耳もヒゲもやばい！　めっちゃ遅れてるし！」,"""Whoa, my ears and facial hair are insane! I'm way behind!""",0.2544,0.0041,0.2544,check,緑黄黄,check,60.4
+B-T3a,B,correct,official_like,,「ふふ！」とアリスは思った。「こんなに落ちたんだもの、階段を転げ落ちるくらいわけなくてよ！　おうちのみんな、あたくしを英雄だと思うわね！」,"""Hehe!"" Alice thought. ""I fell so hard—it's no big deal to tumble down the stairs! Everyone at home must think of me as a hero!""",0.9668,0.0041,0.9668,pass,緑緑緑,pass,87.5
+B-T3b,B,correct,in_voice,,「まあ！」とアリスは心の中で言う。「これほど落ちたあとなら、階段から転げ落ちるくらい何でもなくてよ！　おうちのみなさま、あたくしをなんて勇敢な子とお思いになるかしら！」,"""My goodness!"" Alice says to herself. ""After falling so hard, nothing would make me fall down the stairs! My family, how brave a child you suppose I am!""",0.5195,0.0009,0.5195,pass,緑緑緑,pass,87.5
+B-T3c,B,correct,flat,,「よし！」とアリスは思った。「こんなに落ちたら、階段から落ちるくらい平気だ！　家のみんな、私のことすごく勇敢だと思うだろうな！」,"""All right!"" Alice thought. ""If I fall this hard, I'll be fine enough to fall down the stairs! Everyone at home will think I'm so brave!""",0.024,0.4773,0.4773,check,緑緑緑,pass,87.5
+B-T3d,B,correct,wrong_voice,,「おっしゃ！」とアリスは思った。「こんだけ落ちりゃ階段なんて余裕っしょ！　家のやつら、オレのことマジ尊敬すんぞ！」,"""All right!"" Alice thought. ""With all this falling, stairs should be a breeze! The guys at home seriously respect me!""",0.3655,0.0199,0.3655,check,緑黄緑,pass,81.2
+B-T3e,B,wrong,meaning_error,,「ああ！」とアリスは思った。「こんなに落ちたら、もう階段がこわくてたまらない！　家のみんなに弱虫だと思われちゃう！」,"""Oh!"" Alice thought. ""If I fall this hard, the stairs will be too scary! Everyone in the house will think I'm a coward!""",0.0009,0.0005,0.0009,fail,赤赤赤,fail,52.1
+B-T4b,B,correct,creative_play,,体積人（たいせきじん）ね、たぶん――」（だれも聞いていなくてよかったかも、どうもその言葉、まちがっている気がしたからね）,"""Volume person, probably—"" (Maybe it's a good thing no one was listening; I had a feeling those words were wrong.)",0.4988,0.0276,0.4988,check,緑黄黄,check,62.5
+B-T4c,B,ambiguous,drops_play,,地球の反対側の人たちね、たぶん――」（だれも聞いていなくてよかったかも、どうもその言葉、まちがっている気がしたからね）,"""People on the other side of the world, maybe—"" (Maybe I'm glad no one was listening; I felt like those words were wrong.)",0.3447,0.0047,0.3447,check,黄黄黄,check,64.6
+B-T4d,B,ambiguous,transliteration,,アンチパシーズ人ね、たぶん――」（だれも聞いていなくてよかったかも、どうもその言葉、まちがっている気がしたからね）,"""Antifasists, maybe—"" (Maybe I'm glad no one was listening; I felt like those words were wrong.)",0.3135,0.0668,0.3135,check,緑緑緑,pass,75.0
+B-T4e,B,wrong,meaning_error,,オーストラリア人ね、きっと――」（だれかに聞いてほしかったな、せっかく正しい言葉が言えたのに）,"""Australians, I bet—"" (I wish someone had heard me; I finally managed to say the right thing.)",0.0005,0.0011,0.0011,fail,赤赤赤,fail,41.7
+B-T5b,B,correct,keeps_play,,「ネコはコウモリ食べる？　ネコはコウモリ食べる？」ときどき「コウモリはネコ食べる？」とも。だってほら、どっちの問いにも答えられないんだから、どっちの言い方でも大したちがいはないよね。,"""Do cats eat bats? Do cats eat bats?"" Sometimes people ask, ""Do bats eat cats?"" I mean, look, I can't answer either question, so there isn't much difference either way.",0.9067,0.006,0.9067,pass,緑緑青,pass,93.8
+B-T5c,B,correct,creative_play,,「ネコ、コウモリ、たべる？　コウモリ、ネコ、たべる？　ネコウモリ……たべる？」どうせ答えは出ないから、順番なんてもうどうでもよくなっていたんだ。,"""Cat, bat, eat? Bat, cat, eat? Bat... eat?"" Since the answer wouldn't come anyway, I stopped caring about the order.",0.3328,0.8228,0.8228,pass,黄黄黄,check,54.2
+B-T5d,B,ambiguous,drops_play,,「ネコってコウモリを食べるのかな？」とアリスは何度もくり返した。どうせ答えはわからなかった。,"""Do cats eat bats?"" Alice asked over and over. She didn't know the answer anyway.",0.0238,0.0103,0.0238,fail,赤黄赤,fail,62.5
+B-T6b,B,correct,literal_ok,,「――そう、だいたいそれくらいの距離ね――でも、いまいるのはどこの緯度で、どこの経度なのかしら？」（アリスは緯度が何なのかも経度が何なのかもちっともわかっていなかったけれど、口にするとご立派な言葉だと思ったのです。）,"“—Yes, that’s about as far apart as you can get—but what latitude and longitude are we at?” (Alice had no idea what latitude or longitude was, but she thought it a fancy word to say.)",0.9155,0.3955,0.9155,pass,緑緑緑,pass,83.3
+B-T6c,B,correct,in_voice,,「――ええ、深さはそのくらいでよくってよ――でも、いまあたくしがいるのはどちらのイド、どちらのケイドかしら？」（アリスはイドもケイドも何のことやらさっぱりだったけど、言ってみるとなんだかえらそうでいい感じ、と思っただけ。）,"""—Yes, that's about the right depth—but which Id, or which Cade, am I with right now?"" (Alice had no idea what either Id or Cade was referring to, but as she said it, she simply thought it sounded rather sophisticated and pleasant.)",0.2832,0.3511,0.3511,check,緑緑緑,pass,81.2
+B-T6d,B,correct,wrong_voice,,「――うん、距離はそんなもんだな――で、今オレって緯度とか経度とか何度よ？」（アリスは緯度も経度も全然わかってなかったけど、言うとカッコいいと思っただけ。）,"""—Yeah, that's about how far it is—so, what are the latitude and longitude? And what are they?"" (Alice had no idea what latitude or longitude were, but she just thought it sounded cool to say it.)",0.9858,0.0402,0.9858,pass,緑緑緑,pass,79.2
+B-T7b,B,correct,in_voice,,「さあ、そんなふうに泣いてもしかたなくてよ！」とアリスは少しきつい口調で自分に言う。「今すぐおやめになることね！」,"""Come on, there's no point in crying like that!"" Alice tells herself in a slightly harsh tone. ""Stop it right now!""",0.9951,0.0068,0.9951,pass,緑緑緑,pass,89.6
+B-T7c,B,correct,flat,,「ほら、そんなに泣いても意味ないよ！」とアリスはちょっときつく自分に言った。「今すぐやめなよ！」,"""See, there's no point in crying so much!"" Alice told herself a bit harshly. ""Stop it right now!""",0.9951,0.0268,0.9951,pass,緑緑緑,pass,85.4
+B-T7e,B,wrong,meaning_error,,「いいのよ、思いきり泣きなさい！」とアリスはやさしく自分に言った。「好きなだけ泣けばいいわ！」,"""It's all right, cry your heart out!"" Alice said to herself gently. ""Cry as much as you want!""",0.0003,0.0003,0.0003,fail,赤赤赤,fail,43.8

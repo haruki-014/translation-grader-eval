@@ -1,0 +1,104 @@
+{
+  "_note": "Concept cards for Alice's Adventures in Wonderland by Lewis Carroll (1865, public domain), copied from claude/概念カード_不思議の国のアリス.yaml in the project. Written by Claude; contains no text from any translation. Written in the source language (English). Facts carry `ch` = the chapter where the reader first learns them; only facts with ch <= the segment's chapter are sent.",
+  "cards": [
+    {
+      "id": "style",
+      "kind": "style",
+      "name": "Authorial style",
+      "applies": "all",
+      "summary": "Victorian nonsense told by a warm, slightly teasing narrator to a child listener. The comedy comes from taking words, rules and logic literally, delivered deadpan.",
+      "facts": [
+        {"ch": 1, "text": "Written by Lewis Carroll (Charles L. Dodgson), an Oxford mathematics lecturer, and published in 1865. It grew out of a story told aloud to three young sisters on a boat trip, and it still reads like a story told aloud."},
+        {"ch": 1, "text": "The narrator talks like an adult telling the story to a child: parenthetical asides (\"for, you see, ...\"), gentle irony about Alice's showing off and self-scolding, and comments that let the listener share the joke."},
+        {"ch": 1, "text": "Narration often slips into Alice's own thoughts without quotation marks (\"Down, down, down. Would the fall NEVER come to an end!\"), so parts of the narration carry her voice and feelings rather than the narrator's."},
+        {"ch": 1, "text": "Wordplay is structural, not decoration: half-understood words (Alice says \"the Antipathies\" for the antipodes), literal readings of idioms, and arguments that follow logic to absurd ends."},
+        {"ch": 2, "text": "Verses Alice recites come out as parodies of the moral poems Victorian children memorised (\"How doth the little crocodile\" twists Isaac Watts's busy bee)."},
+        {"ch": 3, "text": "Puns can drive a whole scene (the Mouse's \"tale\" heard as \"tail\", printed in the shape of a tail)."}
+      ],
+      "voice": [
+        "light, quick and playful; never sentimental until the closing pages",
+        "plain, rhythmical sentences built for reading aloud; comic timing through understatement",
+        "an educated, conversational register: neither stiff and archaic nor slangy"
+      ],
+      "preserve": [
+        "the read-aloud rhythm and the narrator's amused distance from Alice",
+        "the function of each joke (which word or rule is being twisted), even when the surface pun cannot survive",
+        "the deadpan contrast between proper tone and absurd content"
+      ],
+      "pitfalls": [
+        "explaining a joke inside the sentence, or flattening it into plain meaning",
+        "a moralising tone; the book mocks moral lessons instead of delivering them",
+        "modern slang or internet register in narration"
+      ]
+    },
+    {
+      "id": "wonderland",
+      "kind": "world",
+      "name": "Wonderland",
+      "applies": "all",
+      "summary": "An underground world with dreamlike logic, where the rules Alice learned above ground (size, time, manners, lessons, law) seem to work and then fail. Its inhabitants treat the nonsense as perfectly normal.",
+      "facts": [
+        {"ch": 1, "text": "Alice reaches it by falling down a rabbit-hole so slowly that she has time to look around, talk to herself and wonder about lessons on the way down."},
+        {"ch": 1, "text": "Eating and drinking change her size, which keeps undoing her plans (she is too big for the door, or too small to reach the key)."},
+        {"ch": 2, "text": "Animals talk, take offence easily and argue on their own terms; Alice is the one who seems to break the rules."},
+        {"ch": 6, "text": "The Cheshire Cat states the premise outright: everyone here is mad, Alice included."},
+        {"ch": 7, "text": "Time itself can be stuck: at the Mad Tea-Party it is always six o'clock, so it is always tea-time."},
+        {"ch": 8, "text": "The Queen of Hearts rules a court of playing cards and orders beheadings constantly; croquet is played with live flamingos and hedgehogs."},
+        {"ch": 9, "text": "The threats are loud but empty: the Gryphon explains that the executions are never actually carried out."},
+        {"ch": 12, "text": "The court tries the Knave with absurd evidence and the Queen demands the sentence before the verdict. Alice wakes up: Wonderland was her dream."}
+      ],
+      "voice": [
+        "curious and unsettling, never truly dangerous",
+        "strangeness is stated matter-of-factly, without wonder-struck \"magic\" language",
+        "institutions (school, court, tea etiquette, croquet) are imitated in form and emptied of sense"
+      ],
+      "preserve": [
+        "inhabitants speak as if their nonsense were obvious and Alice were the unreasonable one",
+        "the parody of real institutions behind each scene"
+      ],
+      "pitfalls": [
+        "horror or real menace beyond what the text gives",
+        "a glittering fairy-tale tone; Wonderland is odd, not enchanted",
+        "signalling the dream ending before chapter 12"
+      ]
+    },
+    {
+      "id": "alice",
+      "kind": "character",
+      "name": "Alice",
+      "applies": "speaker:Alice",
+      "summary": "A well-brought-up Victorian girl, about seven, curious, logical and polite, who keeps testing Wonderland against what she learned at home and at school, and slowly stops deferring to it.",
+      "facts": [
+        {"ch": 1, "text": "Bored on a riverbank beside her sister's book with no pictures; follows the White Rabbit out of pure curiosity, never thinking about how she will get back."},
+        {"ch": 1, "text": "Talks to herself all the time, gives herself good advice she seldom follows, scolds herself sharply, and likes pretending to be two people."},
+        {"ch": 1, "text": "Shows off half-understood schoolroom words (Latitude, Longitude, \"the Antipathies\") even when no one is listening."},
+        {"ch": 1, "text": "Loves her cat Dinah and mentions her without thinking; in chapters 2 and 3 this offends a mouse and frightens birds. Kind-hearted but socially clumsy."},
+        {"ch": 2, "text": "Excitement makes her slip (\"Curiouser and curiouser!\" — the narrator notes she forgot how to speak good English). Changes of size shake her sense of who she is."},
+        {"ch": 5, "text": "Cannot answer the Caterpillar's \"Who are you?\" and recites a lesson poem wrongly."},
+        {"ch": 8, "text": "Grows bolder: hides the gardeners from execution, contradicts the Queen out loud, and reminds herself that the court is only a pack of cards."},
+        {"ch": 12, "text": "Openly defies the court and the Queen, then wakes from the dream."}
+      ],
+      "age_and_background": "About seven (the exact age is stated only in the sequel). Upper-middle-class home, schoolroom lessons, a governess-style idea of good manners.",
+      "voice": [
+        "polite forms with adults and royalty, but candid and literal; she says what she thinks, then worries she was rude",
+        "inner speech is lively, exclamatory and self-addressed, often in the second person",
+        "an educated child's vocabulary, sometimes reaching for words slightly too big for her",
+        "her good upbringing shows in what she says and does (addressing others properly, apologising, worrying about being rude), not in any fixed dialect or old-fashioned manner of speech; a lively, natural child's voice carries it well"
+      ],
+      "register_shifts": [
+        "to herself: frank, bossy, playful",
+        "to Wonderland creatures: polite at first, increasingly impatient",
+        "to royalty: formal deference that cracks into defiance from chapter 8 onward"
+      ],
+      "preserve": [
+        "the gap between good manners and blunt honesty",
+        "childlike logic: careful reasoning from wrong premises"
+      ],
+      "pitfalls": [
+        "a fearful, passive victim, or an adult-sounding voice",
+        "rude or slangy speech (crude words, street slang); even when angry she is a well-raised child",
+        "in early chapters, giving her the confidence she only gains later"
+      ]
+    }
+  ]
+}

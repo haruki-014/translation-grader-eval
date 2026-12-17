@@ -1,0 +1,19 @@
+id,src_lang,tgt_lang,source,reference,candidate,label
+1,en,ja,She left the letter on the table and walked out without a word.,彼女はテーブルに手紙を置くと、何も言わずに出ていった。,彼女はテーブルに手紙を置くと、何も言わずに出ていった。,reference_copy
+1,en,ja,She left the letter on the table and walked out without a word.,彼女はテーブルに手紙を置くと、何も言わずに出ていった。,手紙を机の上に残し、彼女は黙って部屋を後にした。,correct_variant
+1,en,ja,She left the letter on the table and walked out without a word.,彼女はテーブルに手紙を置くと、何も言わずに出ていった。,彼女はテーブルの上の手紙を読んで、笑いながら出ていった。,mistranslation
+2,en,ja,"The rain had stopped, but the streets were still shining.",雨は上がっていたが、通りはまだ光っていた。,雨は上がっていたが、通りはまだ光っていた。,reference_copy
+2,en,ja,"The rain had stopped, but the streets were still shining.",雨は上がっていたが、通りはまだ光っていた。,雨はやんだものの、道はまだ濡れて輝いていた。,correct_variant
+2,en,ja,"The rain had stopped, but the streets were still shining.",雨は上がっていたが、通りはまだ光っていた。,雨が降り始めて、通りは暗くなっていた。,mistranslation
+3,en,ja,"I didn't mean to hurt you, but I know I did.",傷つけるつもりはなかった。でも、傷つけたのはわかってる。,傷つけるつもりはなかった。でも、傷つけたのはわかってる。,reference_copy
+3,en,ja,"I didn't mean to hurt you, but I know I did.",傷つけるつもりはなかった。でも、傷つけたのはわかってる。,君を傷つける気なんてなかったんだ。それでも、傷つけてしまったことはわかってる。,correct_variant
+3,en,ja,"I didn't mean to hurt you, but I know I did.",傷つけるつもりはなかった。でも、傷つけたのはわかってる。,君が僕を傷つけたことはわかっている。,mistranslation
+4,en,ja,He was the kind of man who never forgot a favor.,彼は受けた恩を決して忘れない男だった。,彼は受けた恩を決して忘れない男だった。,reference_copy
+4,en,ja,He was the kind of man who never forgot a favor.,彼は受けた恩を決して忘れない男だった。,一度受けた恩は一生忘れない、そういう人だった。,correct_variant
+4,en,ja,He was the kind of man who never forgot a favor.,彼は受けた恩を決して忘れない男だった。,彼は人に親切にするのを忘れがちな男だった。,mistranslation
+5,ja,en,駅に着いたときには、最終電車はもう出てしまっていた。,"By the time I reached the station, the last train had already left.","By the time I reached the station, the last train had already left.",reference_copy
+5,ja,en,駅に着いたときには、最終電車はもう出てしまっていた。,"By the time I reached the station, the last train had already left.","When I got to the station, I'd already missed the last train.",correct_variant
+5,ja,en,駅に着いたときには、最終電車はもう出てしまっていた。,"By the time I reached the station, the last train had already left.","When I arrived at the station, the last train was just arriving.",mistranslation
+6,ja,en,その店は小さいけれど、いつも笑い声であふれていた。,"The shop was small, but it was always full of laughter.","The shop was small, but it was always full of laughter.",reference_copy
+6,ja,en,その店は小さいけれど、いつも笑い声であふれていた。,"The shop was small, but it was always full of laughter.","It was a tiny shop, yet laughter always filled the place.",correct_variant
+6,ja,en,その店は小さいけれど、いつも笑い声であふれていた。,"The shop was small, but it was always full of laughter.",The shop was large and always quiet.,mistranslation

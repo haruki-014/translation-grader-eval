@@ -1,0 +1,16 @@
+{
+  "plamo_model": "pfnet/plamo-3-translate-0.8b-MLX-4bit",
+  "nli_model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+  "repeats": 2,
+  "plamo_peak_gb": 1.0291681252419949,
+  "backtranslate_sec_mean": 0.14154170324831666,
+  "backtranslate_sec_max": 0.5004611669864971,
+  "nli_sec_mean_per_item": 0.0832891690918396,
+  "nli_sec_max_per_item": 0.6357108749798499,
+  "nli_params_m": 279,
+  "nli_loaded_gb": 0.519,
+  "nli_8bit_gb": 0.26,
+  "deterministic_items": 86,
+  "items": 86,
+  "budget_gb": 1.0
+}

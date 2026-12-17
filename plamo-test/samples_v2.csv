@@ -1,0 +1,61 @@
+id,src_lang,tgt_lang,source,reference,candidate,label,error_type
+1,en,ja,She left the letter on the table and walked out without a word.,彼女はテーブルに手紙を置くと、何も言わずに出ていった。,彼女はテーブルに手紙を置くと、何も言わずに出ていった。,reference_copy,
+1,en,ja,She left the letter on the table and walked out without a word.,彼女はテーブルに手紙を置くと、何も言わずに出ていった。,手紙を机の上に残し、彼女は黙って部屋を後にした。,correct_variant,
+1,en,ja,She left the letter on the table and walked out without a word.,彼女はテーブルに手紙を置くと、何も言わずに出ていった。,彼はテーブルに手紙を置くと、何も言わずに出ていった。,mistranslation,subject
+1,en,ja,She left the letter on the table and walked out without a word.,彼女はテーブルに手紙を置くと、何も言わずに出ていった。,彼女はテーブルに手紙を置くと、ひと言声をかけてから出ていった。,mistranslation,opposite
+1,en,ja,She left the letter on the table and walked out without a word.,彼女はテーブルに手紙を置くと、何も言わずに出ていった。,彼女はテーブルに手紙を置くと、泣きながら何も言わずに出ていった。,mistranslation,addition
+2,en,ja,"The rain had stopped, but the streets were still shining.",雨は上がっていたが、通りはまだ光っていた。,雨は上がっていたが、通りはまだ光っていた。,reference_copy,
+2,en,ja,"The rain had stopped, but the streets were still shining.",雨は上がっていたが、通りはまだ光っていた。,雨はやんだものの、道はまだ濡れて輝いていた。,correct_variant,
+2,en,ja,"The rain had stopped, but the streets were still shining.",雨は上がっていたが、通りはまだ光っていた。,雨は上がりそうだったが、通りはまだ光っていた。,mistranslation,tense
+2,en,ja,"The rain had stopped, but the streets were still shining.",雨は上がっていたが、通りはまだ光っていた。,雨は上がっていたが、通りはもう乾いていた。,mistranslation,opposite
+2,en,ja,"The rain had stopped, but the streets were still shining.",雨は上がっていたが、通りはまだ光っていた。,雨はまだ止んでおらず、通りは光っていた。,mistranslation,negation
+3,en,ja,"I didn't mean to hurt you, but I know I did.",傷つけるつもりはなかった。でも、傷つけたのはわかってる。,傷つけるつもりはなかった。でも、傷つけたのはわかってる。,reference_copy,
+3,en,ja,"I didn't mean to hurt you, but I know I did.",傷つけるつもりはなかった。でも、傷つけたのはわかってる。,君を傷つける気なんてなかったんだ。それでも、傷つけてしまったことはわかってる。,correct_variant,
+3,en,ja,"I didn't mean to hurt you, but I know I did.",傷つけるつもりはなかった。でも、傷つけたのはわかってる。,傷つけるつもりだった。でも、傷つけたのはわかってる。,mistranslation,negation
+3,en,ja,"I didn't mean to hurt you, but I know I did.",傷つけるつもりはなかった。でも、傷つけたのはわかってる。,君が僕を傷つけるつもりがなかったのはわかってる。,mistranslation,subject
+3,en,ja,"I didn't mean to hurt you, but I know I did.",傷つけるつもりはなかった。でも、傷つけたのはわかってる。,傷つけるつもりはなかった。,mistranslation,omission
+4,en,ja,He was the kind of man who never forgot a favor.,彼は受けた恩を決して忘れない男だった。,彼は受けた恩を決して忘れない男だった。,reference_copy,
+4,en,ja,He was the kind of man who never forgot a favor.,彼は受けた恩を決して忘れない男だった。,一度受けた恩は一生忘れない、そういう人だった。,correct_variant,
+4,en,ja,He was the kind of man who never forgot a favor.,彼は受けた恩を決して忘れない男だった。,彼は受けた恩をすぐに忘れる男だった。,mistranslation,opposite
+4,en,ja,He was the kind of man who never forgot a favor.,彼は受けた恩を決して忘れない男だった。,彼は受けた恨みを決して忘れない男だった。,mistranslation,word_choice
+4,en,ja,He was the kind of man who never forgot a favor.,彼は受けた恩を決して忘れない男だった。,彼は受けた恩を決して忘れない男になるだろう。,mistranslation,tense
+5,en,ja,"We waited for three hours, but nobody came.",私たちは三時間待ったが、誰も来なかった。,私たちは三時間待ったが、誰も来なかった。,reference_copy,
+5,en,ja,"We waited for three hours, but nobody came.",私たちは三時間待ったが、誰も来なかった。,三時間も待ち続けたのに、結局誰一人現れなかった。,correct_variant,
+5,en,ja,"We waited for three hours, but nobody came.",私たちは三時間待ったが、誰も来なかった。,私たちは三十分待ったが、誰も来なかった。,mistranslation,number
+5,en,ja,"We waited for three hours, but nobody came.",私たちは三時間待ったが、誰も来なかった。,私たちは三時間待って、みんなが来た。,mistranslation,negation
+5,en,ja,"We waited for three hours, but nobody came.",私たちは三時間待ったが、誰も来なかった。,誰かが三時間私たちを待っていたが、私たちは来なかった。,mistranslation,subject
+6,en,ja,"If you had told me earlier, I could have helped.",もっと早く言ってくれていたら、助けられたのに。,もっと早く言ってくれていたら、助けられたのに。,reference_copy,
+6,en,ja,"If you had told me earlier, I could have helped.",もっと早く言ってくれていたら、助けられたのに。,先に話してくれてさえいれば、力になれたはずだ。,correct_variant,
+6,en,ja,"If you had told me earlier, I could have helped.",もっと早く言ってくれていたら、助けられたのに。,もっと早く言ってくれたので、助けることができた。,mistranslation,tense
+6,en,ja,"If you had told me earlier, I could have helped.",もっと早く言ってくれていたら、助けられたのに。,もっと早く言っていたら、君は僕を助けられたのに。,mistranslation,subject
+6,en,ja,"If you had told me earlier, I could have helped.",もっと早く言ってくれていたら、助けられたのに。,もっと早く言ってくれていても、助けられなかった。,mistranslation,negation
+7,en,ja,The old bookstore closed last winter after fifty years.,その古い本屋は、五十年続いたのち、去年の冬に閉店した。,その古い本屋は、五十年続いたのち、去年の冬に閉店した。,reference_copy,
+7,en,ja,The old bookstore closed last winter after fifty years.,その古い本屋は、五十年続いたのち、去年の冬に閉店した。,半世紀続いた古書店が、昨年の冬に店を閉じた。,correct_variant,
+7,en,ja,The old bookstore closed last winter after fifty years.,その古い本屋は、五十年続いたのち、去年の冬に閉店した。,その古い本屋は、十五年続いたのち、去年の冬に閉店した。,mistranslation,number
+7,en,ja,The old bookstore closed last winter after fifty years.,その古い本屋は、五十年続いたのち、去年の冬に閉店した。,その古い本屋は、五十年続いたが、今年の冬に閉店する。,mistranslation,tense
+7,en,ja,The old bookstore closed last winter after fifty years.,その古い本屋は、五十年続いたのち、去年の冬に閉店した。,その古い本屋は、去年の冬に五十年ぶりに開店した。,mistranslation,opposite
+8,en,ja,"He laughed, although he didn't find it funny at all.",彼は笑ったが、少しも面白いとは思っていなかった。,彼は笑ったが、少しも面白いとは思っていなかった。,reference_copy,
+8,en,ja,"He laughed, although he didn't find it funny at all.",彼は笑ったが、少しも面白いとは思っていなかった。,ちっとも面白くなかったが、彼は笑ってみせた。,correct_variant,
+8,en,ja,"He laughed, although he didn't find it funny at all.",彼は笑ったが、少しも面白いとは思っていなかった。,彼は笑った。とても面白いと思ったからだ。,mistranslation,negation
+8,en,ja,"He laughed, although he didn't find it funny at all.",彼は笑ったが、少しも面白いとは思っていなかった。,彼は笑った。,mistranslation,omission
+8,en,ja,"He laughed, although he didn't find it funny at all.",彼は笑ったが、少しも面白いとは思っていなかった。,彼女は笑ったが、彼は少しも面白いとは思っていなかった。,mistranslation,subject
+9,ja,en,駅に着いたときには、最終電車はもう出てしまっていた。,"By the time I reached the station, the last train had already left.","By the time I reached the station, the last train had already left.",reference_copy,
+9,ja,en,駅に着いたときには、最終電車はもう出てしまっていた。,"By the time I reached the station, the last train had already left.","When I got to the station, I'd already missed the last train.",correct_variant,
+9,ja,en,駅に着いたときには、最終電車はもう出てしまっていた。,"By the time I reached the station, the last train had already left.","When I arrived at the station, the last train was just arriving.",mistranslation,tense
+9,ja,en,駅に着いたときには、最終電車はもう出てしまっていた。,"By the time I reached the station, the last train had already left.","By the time I reached the station, the first train had already left.",mistranslation,word_choice
+9,ja,en,駅に着いたときには、最終電車はもう出てしまっていた。,"By the time I reached the station, the last train had already left.","By the time I reached the station, the last train hadn't left yet.",mistranslation,negation
+10,ja,en,その店は小さいけれど、いつも笑い声であふれていた。,"The shop was small, but it was always full of laughter.","The shop was small, but it was always full of laughter.",reference_copy,
+10,ja,en,その店は小さいけれど、いつも笑い声であふれていた。,"The shop was small, but it was always full of laughter.","It was a tiny shop, yet laughter always filled the place.",correct_variant,
+10,ja,en,その店は小さいけれど、いつも笑い声であふれていた。,"The shop was small, but it was always full of laughter.",The shop was large and always quiet.,mistranslation,opposite
+10,ja,en,その店は小さいけれど、いつも笑い声であふれていた。,"The shop was small, but it was always full of laughter.","The shop was small, but it was sometimes full of laughter.",mistranslation,word_choice
+10,ja,en,その店は小さいけれど、いつも笑い声であふれていた。,"The shop was small, but it was always full of laughter.","The shop was small and old, but it was always full of laughter and music.",mistranslation,addition
+11,ja,en,母は毎朝六時に起きて、家族全員の弁当を作っていた。,My mother got up at six every morning and made lunch boxes for the whole family.,My mother got up at six every morning and made lunch boxes for the whole family.,reference_copy,
+11,ja,en,母は毎朝六時に起きて、家族全員の弁当を作っていた。,My mother got up at six every morning and made lunch boxes for the whole family.,"Every morning, Mom was up at six, packing lunches for all of us.",correct_variant,
+11,ja,en,母は毎朝六時に起きて、家族全員の弁当を作っていた。,My mother got up at six every morning and made lunch boxes for the whole family.,My mother got up at nine every morning and made lunch boxes for the whole family.,mistranslation,number
+11,ja,en,母は毎朝六時に起きて、家族全員の弁当を作っていた。,My mother got up at six every morning and made lunch boxes for the whole family.,"Every morning at six, the whole family made lunch boxes for my mother.",mistranslation,subject
+11,ja,en,母は毎朝六時に起きて、家族全員の弁当を作っていた。,My mother got up at six every morning and made lunch boxes for the whole family.,My mother got up at six every morning.,mistranslation,omission
+12,ja,en,彼は約束の時間に十分遅れて、謝りもしなかった。,He was ten minutes late for our appointment and didn't even apologize.,He was ten minutes late for our appointment and didn't even apologize.,reference_copy,
+12,ja,en,彼は約束の時間に十分遅れて、謝りもしなかった。,He was ten minutes late for our appointment and didn't even apologize.,He showed up ten minutes late and didn't so much as say sorry.,correct_variant,
+12,ja,en,彼は約束の時間に十分遅れて、謝りもしなかった。,He was ten minutes late for our appointment and didn't even apologize.,He was ten minutes late for our appointment and apologized many times.,mistranslation,negation
+12,ja,en,彼は約束の時間に十分遅れて、謝りもしなかった。,He was ten minutes late for our appointment and didn't even apologize.,He was ten hours late for our appointment and didn't even apologize.,mistranslation,number
+12,ja,en,彼は約束の時間に十分遅れて、謝りもしなかった。,He was ten minutes late for our appointment and didn't even apologize.,He was ten minutes early for our appointment and didn't even apologize.,mistranslation,opposite

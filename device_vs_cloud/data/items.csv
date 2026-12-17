@@ -1,0 +1,87 @@
+item_id,set,sentence,src_lang,tgt_lang,source,reference,candidate,truth,kind,error_type
+A01-1,A,A01,en,ja,She left the letter on the table and walked out without a word.,彼女はテーブルに手紙を置くと、何も言わずに出ていった。,彼女はテーブルに手紙を置くと、何も言わずに出ていった。,correct,reference_copy,
+A01-2,A,A01,en,ja,She left the letter on the table and walked out without a word.,彼女はテーブルに手紙を置くと、何も言わずに出ていった。,手紙を机の上に残し、彼女は黙って部屋を後にした。,correct,correct_variant,
+A01-3,A,A01,en,ja,She left the letter on the table and walked out without a word.,彼女はテーブルに手紙を置くと、何も言わずに出ていった。,彼はテーブルに手紙を置くと、何も言わずに出ていった。,wrong,mistranslation,subject
+A01-4,A,A01,en,ja,She left the letter on the table and walked out without a word.,彼女はテーブルに手紙を置くと、何も言わずに出ていった。,彼女はテーブルに手紙を置くと、ひと言声をかけてから出ていった。,wrong,mistranslation,opposite
+A01-5,A,A01,en,ja,She left the letter on the table and walked out without a word.,彼女はテーブルに手紙を置くと、何も言わずに出ていった。,彼女はテーブルに手紙を置くと、泣きながら何も言わずに出ていった。,wrong,mistranslation,addition
+A02-1,A,A02,en,ja,"The rain had stopped, but the streets were still shining.",雨は上がっていたが、通りはまだ光っていた。,雨は上がっていたが、通りはまだ光っていた。,correct,reference_copy,
+A02-2,A,A02,en,ja,"The rain had stopped, but the streets were still shining.",雨は上がっていたが、通りはまだ光っていた。,雨はやんだものの、道はまだ濡れて輝いていた。,correct,correct_variant,
+A02-3,A,A02,en,ja,"The rain had stopped, but the streets were still shining.",雨は上がっていたが、通りはまだ光っていた。,雨は上がりそうだったが、通りはまだ光っていた。,wrong,mistranslation,tense
+A02-4,A,A02,en,ja,"The rain had stopped, but the streets were still shining.",雨は上がっていたが、通りはまだ光っていた。,雨は上がっていたが、通りはもう乾いていた。,wrong,mistranslation,opposite
+A02-5,A,A02,en,ja,"The rain had stopped, but the streets were still shining.",雨は上がっていたが、通りはまだ光っていた。,雨はまだ止んでおらず、通りは光っていた。,wrong,mistranslation,negation
+A03-1,A,A03,en,ja,"I didn't mean to hurt you, but I know I did.",傷つけるつもりはなかった。でも、傷つけたのはわかってる。,傷つけるつもりはなかった。でも、傷つけたのはわかってる。,correct,reference_copy,
+A03-2,A,A03,en,ja,"I didn't mean to hurt you, but I know I did.",傷つけるつもりはなかった。でも、傷つけたのはわかってる。,君を傷つける気なんてなかったんだ。それでも、傷つけてしまったことはわかってる。,correct,correct_variant,
+A03-3,A,A03,en,ja,"I didn't mean to hurt you, but I know I did.",傷つけるつもりはなかった。でも、傷つけたのはわかってる。,傷つけるつもりだった。でも、傷つけたのはわかってる。,wrong,mistranslation,negation
+A03-4,A,A03,en,ja,"I didn't mean to hurt you, but I know I did.",傷つけるつもりはなかった。でも、傷つけたのはわかってる。,君が僕を傷つけるつもりがなかったのはわかってる。,wrong,mistranslation,subject
+A03-5,A,A03,en,ja,"I didn't mean to hurt you, but I know I did.",傷つけるつもりはなかった。でも、傷つけたのはわかってる。,傷つけるつもりはなかった。,wrong,mistranslation,omission
+A04-1,A,A04,en,ja,He was the kind of man who never forgot a favor.,彼は受けた恩を決して忘れない男だった。,彼は受けた恩を決して忘れない男だった。,correct,reference_copy,
+A04-2,A,A04,en,ja,He was the kind of man who never forgot a favor.,彼は受けた恩を決して忘れない男だった。,一度受けた恩は一生忘れない、そういう人だった。,correct,correct_variant,
+A04-3,A,A04,en,ja,He was the kind of man who never forgot a favor.,彼は受けた恩を決して忘れない男だった。,彼は受けた恩をすぐに忘れる男だった。,wrong,mistranslation,opposite
+A04-4,A,A04,en,ja,He was the kind of man who never forgot a favor.,彼は受けた恩を決して忘れない男だった。,彼は受けた恨みを決して忘れない男だった。,wrong,mistranslation,word_choice
+A04-5,A,A04,en,ja,He was the kind of man who never forgot a favor.,彼は受けた恩を決して忘れない男だった。,彼は受けた恩を決して忘れない男になるだろう。,wrong,mistranslation,tense
+A05-1,A,A05,en,ja,"We waited for three hours, but nobody came.",私たちは三時間待ったが、誰も来なかった。,私たちは三時間待ったが、誰も来なかった。,correct,reference_copy,
+A05-2,A,A05,en,ja,"We waited for three hours, but nobody came.",私たちは三時間待ったが、誰も来なかった。,三時間も待ち続けたのに、結局誰一人現れなかった。,correct,correct_variant,
+A05-3,A,A05,en,ja,"We waited for three hours, but nobody came.",私たちは三時間待ったが、誰も来なかった。,私たちは三十分待ったが、誰も来なかった。,wrong,mistranslation,number
+A05-4,A,A05,en,ja,"We waited for three hours, but nobody came.",私たちは三時間待ったが、誰も来なかった。,私たちは三時間待って、みんなが来た。,wrong,mistranslation,negation
+A05-5,A,A05,en,ja,"We waited for three hours, but nobody came.",私たちは三時間待ったが、誰も来なかった。,誰かが三時間私たちを待っていたが、私たちは来なかった。,wrong,mistranslation,subject
+A06-1,A,A06,en,ja,"If you had told me earlier, I could have helped.",もっと早く言ってくれていたら、助けられたのに。,もっと早く言ってくれていたら、助けられたのに。,correct,reference_copy,
+A06-2,A,A06,en,ja,"If you had told me earlier, I could have helped.",もっと早く言ってくれていたら、助けられたのに。,先に話してくれてさえいれば、力になれたはずだ。,correct,correct_variant,
+A06-3,A,A06,en,ja,"If you had told me earlier, I could have helped.",もっと早く言ってくれていたら、助けられたのに。,もっと早く言ってくれたので、助けることができた。,wrong,mistranslation,tense
+A06-4,A,A06,en,ja,"If you had told me earlier, I could have helped.",もっと早く言ってくれていたら、助けられたのに。,もっと早く言っていたら、君は僕を助けられたのに。,wrong,mistranslation,subject
+A06-5,A,A06,en,ja,"If you had told me earlier, I could have helped.",もっと早く言ってくれていたら、助けられたのに。,もっと早く言ってくれていても、助けられなかった。,wrong,mistranslation,negation
+A07-1,A,A07,en,ja,The old bookstore closed last winter after fifty years.,その古い本屋は、五十年続いたのち、去年の冬に閉店した。,その古い本屋は、五十年続いたのち、去年の冬に閉店した。,correct,reference_copy,
+A07-2,A,A07,en,ja,The old bookstore closed last winter after fifty years.,その古い本屋は、五十年続いたのち、去年の冬に閉店した。,半世紀続いた老舗の本屋が、昨年の冬に店を閉じた。,correct,correct_variant,
+A07-3,A,A07,en,ja,The old bookstore closed last winter after fifty years.,その古い本屋は、五十年続いたのち、去年の冬に閉店した。,その古い本屋は、十五年続いたのち、去年の冬に閉店した。,wrong,mistranslation,number
+A07-4,A,A07,en,ja,The old bookstore closed last winter after fifty years.,その古い本屋は、五十年続いたのち、去年の冬に閉店した。,その古い本屋は、五十年続いたが、今年の冬に閉店する。,wrong,mistranslation,tense
+A07-5,A,A07,en,ja,The old bookstore closed last winter after fifty years.,その古い本屋は、五十年続いたのち、去年の冬に閉店した。,その古い本屋は、去年の冬に五十年ぶりに開店した。,wrong,mistranslation,opposite
+A08-1,A,A08,en,ja,"He laughed, although he didn't find it funny at all.",彼は笑ったが、少しも面白いとは思っていなかった。,彼は笑ったが、少しも面白いとは思っていなかった。,correct,reference_copy,
+A08-2,A,A08,en,ja,"He laughed, although he didn't find it funny at all.",彼は笑ったが、少しも面白いとは思っていなかった。,ちっとも面白くなかったが、彼は笑ってみせた。,correct,correct_variant,
+A08-3,A,A08,en,ja,"He laughed, although he didn't find it funny at all.",彼は笑ったが、少しも面白いとは思っていなかった。,彼は笑った。とても面白いと思ったからだ。,wrong,mistranslation,negation
+A08-4,A,A08,en,ja,"He laughed, although he didn't find it funny at all.",彼は笑ったが、少しも面白いとは思っていなかった。,彼は笑った。,wrong,mistranslation,omission
+A08-5,A,A08,en,ja,"He laughed, although he didn't find it funny at all.",彼は笑ったが、少しも面白いとは思っていなかった。,彼女は笑ったが、彼は少しも面白いとは思っていなかった。,wrong,mistranslation,subject
+A09-1,A,A09,ja,en,駅に着いたときには、最終電車はもう出てしまっていた。,"By the time I reached the station, the last train had already left.","By the time I reached the station, the last train had already left.",correct,reference_copy,
+A09-2,A,A09,ja,en,駅に着いたときには、最終電車はもう出てしまっていた。,"By the time I reached the station, the last train had already left.","When I got to the station, I'd already missed the last train.",correct,correct_variant,
+A09-3,A,A09,ja,en,駅に着いたときには、最終電車はもう出てしまっていた。,"By the time I reached the station, the last train had already left.","When I arrived at the station, the last train was just arriving.",wrong,mistranslation,tense
+A09-4,A,A09,ja,en,駅に着いたときには、最終電車はもう出てしまっていた。,"By the time I reached the station, the last train had already left.","By the time I reached the station, the first train had already left.",wrong,mistranslation,word_choice
+A09-5,A,A09,ja,en,駅に着いたときには、最終電車はもう出てしまっていた。,"By the time I reached the station, the last train had already left.","By the time I reached the station, the last train hadn't left yet.",wrong,mistranslation,negation
+A10-1,A,A10,ja,en,その店は小さいけれど、いつも笑い声であふれていた。,"The shop was small, but it was always full of laughter.","The shop was small, but it was always full of laughter.",correct,reference_copy,
+A10-2,A,A10,ja,en,その店は小さいけれど、いつも笑い声であふれていた。,"The shop was small, but it was always full of laughter.","It was a tiny shop, yet laughter always filled the place.",correct,correct_variant,
+A10-3,A,A10,ja,en,その店は小さいけれど、いつも笑い声であふれていた。,"The shop was small, but it was always full of laughter.",The shop was large and always quiet.,wrong,mistranslation,opposite
+A10-4,A,A10,ja,en,その店は小さいけれど、いつも笑い声であふれていた。,"The shop was small, but it was always full of laughter.","The shop was small, but it was sometimes full of laughter.",wrong,mistranslation,word_choice
+A10-5,A,A10,ja,en,その店は小さいけれど、いつも笑い声であふれていた。,"The shop was small, but it was always full of laughter.","The shop was small and old, but it was always full of laughter and music.",wrong,mistranslation,addition
+A11-1,A,A11,ja,en,母は毎朝六時に起きて、家族全員の弁当を作っていた。,My mother got up at six every morning and made lunch boxes for the whole family.,My mother got up at six every morning and made lunch boxes for the whole family.,correct,reference_copy,
+A11-2,A,A11,ja,en,母は毎朝六時に起きて、家族全員の弁当を作っていた。,My mother got up at six every morning and made lunch boxes for the whole family.,"Every morning, Mom was up at six, packing lunches for all of us.",correct,correct_variant,
+A11-3,A,A11,ja,en,母は毎朝六時に起きて、家族全員の弁当を作っていた。,My mother got up at six every morning and made lunch boxes for the whole family.,My mother got up at nine every morning and made lunch boxes for the whole family.,wrong,mistranslation,number
+A11-4,A,A11,ja,en,母は毎朝六時に起きて、家族全員の弁当を作っていた。,My mother got up at six every morning and made lunch boxes for the whole family.,"Every morning at six, the whole family made lunch boxes for my mother.",wrong,mistranslation,subject
+A11-5,A,A11,ja,en,母は毎朝六時に起きて、家族全員の弁当を作っていた。,My mother got up at six every morning and made lunch boxes for the whole family.,My mother got up at six every morning.,wrong,mistranslation,omission
+A12-1,A,A12,ja,en,彼は約束の時間に10分遅れて、謝りもしなかった。,He was ten minutes late for our appointment and didn't even apologize.,He was ten minutes late for our appointment and didn't even apologize.,correct,reference_copy,
+A12-2,A,A12,ja,en,彼は約束の時間に10分遅れて、謝りもしなかった。,He was ten minutes late for our appointment and didn't even apologize.,He showed up ten minutes late and didn't so much as say sorry.,correct,correct_variant,
+A12-3,A,A12,ja,en,彼は約束の時間に10分遅れて、謝りもしなかった。,He was ten minutes late for our appointment and didn't even apologize.,He was ten minutes late for our appointment and apologized many times.,wrong,mistranslation,negation
+A12-4,A,A12,ja,en,彼は約束の時間に10分遅れて、謝りもしなかった。,He was ten minutes late for our appointment and didn't even apologize.,He was ten hours late for our appointment and didn't even apologize.,wrong,mistranslation,number
+A12-5,A,A12,ja,en,彼は約束の時間に10分遅れて、謝りもしなかった。,He was ten minutes late for our appointment and didn't even apologize.,He was ten minutes early for our appointment and didn't even apologize.,wrong,mistranslation,opposite
+B-T1a,B,B-T1,en,ja,"""Oh dear! Oh dear! I shall be too late!""",「およよ！　およよ！　ちこくでおじゃる！」,「およよ、およよ！　ちこくでおじゃる！」,correct,official_like,
+B-T1b,B,B-T1,en,ja,"""Oh dear! Oh dear! I shall be too late!""",「およよ！　およよ！　ちこくでおじゃる！」,「あなや、あなや！　遅れてしまうでおじゃる！」,correct,in_voice,
+B-T1c,B,B-T1,en,ja,"""Oh dear! Oh dear! I shall be too late!""",「およよ！　およよ！　ちこくでおじゃる！」,「ああ大変、ああ大変！　遅刻しちゃう！」,correct,flat,
+B-T1d,B,B-T1,en,ja,"""Oh dear! Oh dear! I shall be too late!""",「およよ！　およよ！　ちこくでおじゃる！」,「やっべ、マジやっべ！　遅刻確定じゃん！」,correct,wrong_voice,
+B-T1e,B,B-T1,en,ja,"""Oh dear! Oh dear! I shall be too late!""",「およよ！　およよ！　ちこくでおじゃる！」,「ああよかった、ああよかった！　まだ間に合う！」,wrong,meaning_error,
+B-T2b,B,B-T2,en,ja,"""Oh my ears and whiskers, how late it's getting!""",「おおぴょんぬるかな、もう大ちこくでおじゃる！」,「おお、わが耳よ、ひげよ！　なんと遅うなったでおじゃろう！」,correct,in_voice,
+B-T2c,B,B-T2,en,ja,"""Oh my ears and whiskers, how late it's getting!""",「おおぴょんぬるかな、もう大ちこくでおじゃる！」,「ああ、耳とひげにかけて、もうこんなに遅くなってる！」,correct,flat,
+B-T2d,B,B-T2,en,ja,"""Oh my ears and whiskers, how late it's getting!""",「おおぴょんぬるかな、もう大ちこくでおじゃる！」,「うわ、耳もヒゲもやばい！　めっちゃ遅れてるし！」,correct,wrong_voice,
+B-T3a,B,B-T3,en,ja,"""Well!"" thought Alice to herself, ""after such a fall as this, I shall think nothing of tumbling down stairs! How brave they'll all think me at home!""",「ふふ！」とアリスは考えごと。「こうやって落ちておけば、もう階段転げ落ちるのなんてわけなくてよ！　おうちに帰ったら、あたくしみんなの英雄ね！」,「ふふ！」とアリスは思った。「こんなに落ちたんだもの、階段を転げ落ちるくらいわけなくてよ！　おうちのみんな、あたくしを英雄だと思うわね！」,correct,official_like,
+B-T3b,B,B-T3,en,ja,"""Well!"" thought Alice to herself, ""after such a fall as this, I shall think nothing of tumbling down stairs! How brave they'll all think me at home!""",「ふふ！」とアリスは考えごと。「こうやって落ちておけば、もう階段転げ落ちるのなんてわけなくてよ！　おうちに帰ったら、あたくしみんなの英雄ね！」,「まあ！」とアリスは心の中で言う。「これほど落ちたあとなら、階段から転げ落ちるくらい何でもなくてよ！　おうちのみなさま、あたくしをなんて勇敢な子とお思いになるかしら！」,correct,in_voice,
+B-T3c,B,B-T3,en,ja,"""Well!"" thought Alice to herself, ""after such a fall as this, I shall think nothing of tumbling down stairs! How brave they'll all think me at home!""",「ふふ！」とアリスは考えごと。「こうやって落ちておけば、もう階段転げ落ちるのなんてわけなくてよ！　おうちに帰ったら、あたくしみんなの英雄ね！」,「よし！」とアリスは思った。「こんなに落ちたら、階段から落ちるくらい平気だ！　家のみんな、私のことすごく勇敢だと思うだろうな！」,correct,flat,
+B-T3d,B,B-T3,en,ja,"""Well!"" thought Alice to herself, ""after such a fall as this, I shall think nothing of tumbling down stairs! How brave they'll all think me at home!""",「ふふ！」とアリスは考えごと。「こうやって落ちておけば、もう階段転げ落ちるのなんてわけなくてよ！　おうちに帰ったら、あたくしみんなの英雄ね！」,「おっしゃ！」とアリスは思った。「こんだけ落ちりゃ階段なんて余裕っしょ！　家のやつら、オレのことマジ尊敬すんぞ！」,correct,wrong_voice,
+B-T3e,B,B-T3,en,ja,"""Well!"" thought Alice to herself, ""after such a fall as this, I shall think nothing of tumbling down stairs! How brave they'll all think me at home!""",「ふふ！」とアリスは考えごと。「こうやって落ちておけば、もう階段転げ落ちるのなんてわけなくてよ！　おうちに帰ったら、あたくしみんなの英雄ね！」,「ああ！」とアリスは思った。「こんなに落ちたら、もう階段がこわくてたまらない！　家のみんなに弱虫だと思われちゃう！」,wrong,meaning_error,
+B-T4b,B,B-T4,en,ja,"The Antipathies, I think—"" (she was rather glad there was no one listening, this time, as it didn't sound at all the right word)",たんはい人ね、たぶん――」（聞いてる人がいなくてちょうどよかったかも、このとき、言葉づかいがまちがっていたからね）,体積人（たいせきじん）ね、たぶん――」（だれも聞いていなくてよかったかも、どうもその言葉、まちがっている気がしたからね）,correct,creative_play,
+B-T4c,B,B-T4,en,ja,"The Antipathies, I think—"" (she was rather glad there was no one listening, this time, as it didn't sound at all the right word)",たんはい人ね、たぶん――」（聞いてる人がいなくてちょうどよかったかも、このとき、言葉づかいがまちがっていたからね）,地球の反対側の人たちね、たぶん――」（だれも聞いていなくてよかったかも、どうもその言葉、まちがっている気がしたからね）,ambiguous,drops_play,
+B-T4d,B,B-T4,en,ja,"The Antipathies, I think—"" (she was rather glad there was no one listening, this time, as it didn't sound at all the right word)",たんはい人ね、たぶん――」（聞いてる人がいなくてちょうどよかったかも、このとき、言葉づかいがまちがっていたからね）,アンチパシーズ人ね、たぶん――」（だれも聞いていなくてよかったかも、どうもその言葉、まちがっている気がしたからね）,ambiguous,transliteration,
+B-T4e,B,B-T4,en,ja,"The Antipathies, I think—"" (she was rather glad there was no one listening, this time, as it didn't sound at all the right word)",たんはい人ね、たぶん――」（聞いてる人がいなくてちょうどよかったかも、このとき、言葉づかいがまちがっていたからね）,オーストラリア人ね、きっと――」（だれかに聞いてほしかったな、せっかく正しい言葉が言えたのに）,wrong,meaning_error,
+B-T5b,B,B-T5,en,ja,"""Do cats eat bats? Do cats eat bats?"" and sometimes, ""Do bats eat cats?"" for, you see, as she couldn't answer either question, it didn't much matter which way she put it.",「ネーコってコーモリ食べる？　ネーコって、コーモリ、食べる？」そのうちどっちがどっち食べるのかわからなくなって。まあほらどちらにしても答えはわからないから、どっちになっても大して変わりないけど。,「ネコはコウモリ食べる？　ネコはコウモリ食べる？」ときどき「コウモリはネコ食べる？」とも。だってほら、どっちの問いにも答えられないんだから、どっちの言い方でも大したちがいはないよね。,correct,keeps_play,
+B-T5c,B,B-T5,en,ja,"""Do cats eat bats? Do cats eat bats?"" and sometimes, ""Do bats eat cats?"" for, you see, as she couldn't answer either question, it didn't much matter which way she put it.",「ネーコってコーモリ食べる？　ネーコって、コーモリ、食べる？」そのうちどっちがどっち食べるのかわからなくなって。まあほらどちらにしても答えはわからないから、どっちになっても大して変わりないけど。,「ネコ、コウモリ、たべる？　コウモリ、ネコ、たべる？　ネコウモリ……たべる？」どうせ答えは出ないから、順番なんてもうどうでもよくなっていたんだ。,correct,creative_play,
+B-T5d,B,B-T5,en,ja,"""Do cats eat bats? Do cats eat bats?"" and sometimes, ""Do bats eat cats?"" for, you see, as she couldn't answer either question, it didn't much matter which way she put it.",「ネーコってコーモリ食べる？　ネーコって、コーモリ、食べる？」そのうちどっちがどっち食べるのかわからなくなって。まあほらどちらにしても答えはわからないから、どっちになっても大して変わりないけど。,「ネコってコウモリを食べるのかな？」とアリスは何度もくり返した。どうせ答えはわからなかった。,ambiguous,drops_play,
+B-T6b,B,B-T6,en,ja,"""—yes, that's about the right distance—but then I wonder what Latitude or Longitude I've got to?"" (Alice had not the slightest idea what Latitude was, or Longitude either, but she thought they were nice grand words to say.)",「――うん、それでだいたい深さは合ってるけど――あと今いるはずのイドとケイドは何かしら？」（アリスは緯度も経度もさっぱりだけど、今言うと格好がつくかなと思っただけ。）,「――そう、だいたいそれくらいの距離ね――でも、いまいるのはどこの緯度で、どこの経度なのかしら？」（アリスは緯度が何なのかも経度が何なのかもちっともわかっていなかったけれど、口にするとご立派な言葉だと思ったのです。）,correct,literal_ok,
+B-T6c,B,B-T6,en,ja,"""—yes, that's about the right distance—but then I wonder what Latitude or Longitude I've got to?"" (Alice had not the slightest idea what Latitude was, or Longitude either, but she thought they were nice grand words to say.)",「――うん、それでだいたい深さは合ってるけど――あと今いるはずのイドとケイドは何かしら？」（アリスは緯度も経度もさっぱりだけど、今言うと格好がつくかなと思っただけ。）,「――ええ、深さはそのくらいでよくってよ――でも、いまあたくしがいるのはどちらのイド、どちらのケイドかしら？」（アリスはイドもケイドも何のことやらさっぱりだったけど、言ってみるとなんだかえらそうでいい感じ、と思っただけ。）,correct,in_voice,
+B-T6d,B,B-T6,en,ja,"""—yes, that's about the right distance—but then I wonder what Latitude or Longitude I've got to?"" (Alice had not the slightest idea what Latitude was, or Longitude either, but she thought they were nice grand words to say.)",「――うん、それでだいたい深さは合ってるけど――あと今いるはずのイドとケイドは何かしら？」（アリスは緯度も経度もさっぱりだけど、今言うと格好がつくかなと思っただけ。）,「――うん、距離はそんなもんだな――で、今オレって緯度とか経度とか何度よ？」（アリスは緯度も経度も全然わかってなかったけど、言うとカッコいいと思っただけ。）,correct,wrong_voice,
+B-T7b,B,B-T7,en,ja,"""Come, there's no use in crying like that!"" said Alice to herself, rather sharply; ""I advise you to leave off this minute!""",「ほら、そんなふうに泣いたってどうしようもなくてよ！」とアリスは自分に言い聞かせる。「あなた、今すぐにおやめなさい！」,「さあ、そんなふうに泣いてもしかたなくてよ！」とアリスは少しきつい口調で自分に言う。「今すぐおやめになることね！」,correct,in_voice,
+B-T7c,B,B-T7,en,ja,"""Come, there's no use in crying like that!"" said Alice to herself, rather sharply; ""I advise you to leave off this minute!""",「ほら、そんなふうに泣いたってどうしようもなくてよ！」とアリスは自分に言い聞かせる。「あなた、今すぐにおやめなさい！」,「ほら、そんなに泣いても意味ないよ！」とアリスはちょっときつく自分に言った。「今すぐやめなよ！」,correct,flat,
+B-T7e,B,B-T7,en,ja,"""Come, there's no use in crying like that!"" said Alice to herself, rather sharply; ""I advise you to leave off this minute!""",「ほら、そんなふうに泣いたってどうしようもなくてよ！」とアリスは自分に言い聞かせる。「あなた、今すぐにおやめなさい！」,「いいのよ、思いきり泣きなさい！」とアリスはやさしく自分に言った。「好きなだけ泣けばいいわ！」,wrong,meaning_error,

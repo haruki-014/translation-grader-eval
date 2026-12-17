@@ -1,0 +1,23 @@
+[project]
+name = "ai-test"
+version = "0.1.0"
+description = "採点AIの検証キット（plamo-test・generic_ai_compare・device_vs_cloud）で共通の環境"
+requires-python = ">=3.12,<3.13"
+# 版は、第2・3回（plamo-test）で動いていた ~/Desktop/test/.venv に合わせて固定
+# generic_ai_compare は標準ライブラリだけで動く（追加は不要）
+dependencies = [
+    "mlx==0.32.4",                   # Apple Silicon 用の計算ライブラリ（PLaMo を動かす）
+    "mlx-lm==0.32.2",                # MLX で言語モデルを読み込み・生成する
+    "numba==0.68.1",                 # PLaMo のトークナイザーが使う
+    "torch==2.15.0",                 # NLI・埋め込みを MPS で動かす
+    "transformers==5.24.0",          # NLI のモデルとトークナイザー、PLaMo のトークナイザー
+    "sentencepiece==0.2.3",          # mDeBERTa-v3 のトークナイザー
+    "protobuf==7.36.2",              # 同上
+    "sentence-transformers==6.3.0",  # plamo-test：埋め込み類似度（MiniLM・e5）
+    "sacrebleu==2.6.0",              # plamo-test：chrF
+]
+
+[tool.uv]
+package = false
+# mlx は Apple Silicon の Mac でしか動かないので、ロックもその環境だけで解く
+environments = ["sys_platform == 'darwin' and platform_machine == 'arm64'"]
